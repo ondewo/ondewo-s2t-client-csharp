@@ -52,11 +52,11 @@ export
 
 # MUST BE THE SAME AS THE API in Major and Minor Version Number
 # example: API 1.2.0 --> Client 1.2.X
-ONDEWO_S2T_VERSION=7.6.2
+ONDEWO_S2T_VERSION=7.7.0
 
 # Submodule pins. Both are checked out by `make checkout_defined_submodule_versions`, so the
 # generated code is always reproducible from this file alone.
-ONDEWO_S2T_API_GIT_BRANCH=tags/7.6.0
+ONDEWO_S2T_API_GIT_BRANCH=tags/7.7.0
 ONDEWO_PROTO_COMPILER_GIT_BRANCH=tags/5.17.0
 
 # Both credentials come from the ondewo-devops-accounts repository and nowhere else:

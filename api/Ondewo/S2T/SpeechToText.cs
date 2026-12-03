@@ -79,422 +79,443 @@ namespace Ondewo.S2T {
             "c2VfZmFzdF90cmFuc2NyaXB0aW9uX2FwaRgBIAEoCEgAiAEBEicKGnVzZV9k",
             "ZXRhaWxlZF9vdXRwdXRfZm9ybWF0GAIgASgISAGIAQFCHQobX3VzZV9mYXN0",
             "X3RyYW5zY3JpcHRpb25fYXBpQh0KG191c2VfZGV0YWlsZWRfb3V0cHV0X2Zv",
-            "cm1hdCLXAgoaVHJhbnNjcmlwdGlvblJldHVybk9wdGlvbnMSHgoWcmV0dXJu",
+            "cm1hdCL2AgoaVHJhbnNjcmlwdGlvblJldHVybk9wdGlvbnMSHgoWcmV0dXJu",
             "X3N0YXJ0X29mX3NwZWVjaBgBIAEoCBIUCgxyZXR1cm5fYXVkaW8YAiABKAgS",
             "HwoXcmV0dXJuX2NvbmZpZGVuY2Vfc2NvcmUYAyABKAgSKQohcmV0dXJuX2Fs",
             "dGVybmF0aXZlX3RyYW5zY3JpcHRpb25zGAQgASgIEiwKJHJldHVybl9hbHRl",
             "cm5hdGl2ZV90cmFuc2NyaXB0aW9uc19uchgFIAEoBRIgChhyZXR1cm5fYWx0",
             "ZXJuYXRpdmVfd29yZHMYBiABKAgSIwobcmV0dXJuX2FsdGVybmF0aXZlX3dv",
             "cmRzX25yGAcgASgFEhoKEnJldHVybl93b3JkX3RpbWluZxgIIAEoCBImCh5y",
-            "ZXR1cm5fZW5kX29mX3NwZWVjaF9jYW5kaWRhdGUYCSABKAgi3wIKGVV0dGVy",
-            "YW5jZURldGVjdGlvbk9wdGlvbnMSHgoUdHJhbnNjcmliZV9ub3RfZmluYWwY",
-            "ASABKAhIABIaChJuZXh0X2NodW5rX3RpbWVvdXQYAiABKAISOgoOdHVybl9k",
-            "ZXRlY3Rpb24YAyABKAsyIC5vbmRld28uczJ0LlR1cm5EZXRlY3Rpb25PcHRp",
-            "b25zSAESIQoUbWluX2F1ZGlvX2NodW5rX3NpemUYBCABKANIAogBARIwCiN0",
-            "cmFuc2NyaWJlX25vdF9maW5hbF9wZXJpb2Rfc2Vjb25kcxgFIAEoAkgDiAEB",
-            "QhwKGm9uZW9mX3RyYW5zY3JpYmVfbm90X2ZpbmFsQhYKFG9uZW9mX3R1cm5f",
-            "ZGV0ZWN0aW9uQhcKFV9taW5fYXVkaW9fY2h1bmtfc2l6ZUImCiRfdHJhbnNj",
-            "cmliZV9ub3RfZmluYWxfcGVyaW9kX3NlY29uZHMikAEKFVBvc3RQcm9jZXNz",
-            "aW5nT3B0aW9ucxIbChNzcGVsbGluZ19jb3JyZWN0aW9uGAEgASgIEhEKCW5v",
-            "cm1hbGl6ZRgCIAEoCBIqCgZjb25maWcYAyABKAsyGi5vbmRld28uczJ0LlBv",
-            "c3RQcm9jZXNzaW5nEhsKE2xsbV9wb3N0X3Byb2Nlc3NpbmcYBCABKAgiowEK",
-            "DVRyYW5zY3JpcHRpb24SFQoNdHJhbnNjcmlwdGlvbhgBIAEoCRIYChBjb25m",
-            "aWRlbmNlX3Njb3JlGAIgASgCEiUKBXdvcmRzGAMgAygLMhYub25kZXdvLnMy",
-            "dC5Xb3JkRGV0YWlsEjoKDGFsdGVybmF0aXZlcxgEIAMoCzIkLm9uZGV3by5z",
-            "MnQuVHJhbnNjcmlwdGlvbkFsdGVybmF0aXZlImkKGFRyYW5zY3JpcHRpb25B",
-            "bHRlcm5hdGl2ZRISCgp0cmFuc2NyaXB0GAEgASgJEhIKCmNvbmZpZGVuY2UY",
-            "AiABKAISJQoFd29yZHMYAyADKAsyFi5vbmRld28uczJ0LldvcmREZXRhaWwi",
-            "jAEKCldvcmREZXRhaWwSEgoKc3RhcnRfdGltZRgBIAEoAhIQCghlbmRfdGlt",
-            "ZRgCIAEoAhIMCgR3b3JkGAMgASgJEhIKCmNvbmZpZGVuY2UYBCABKAISNgoR",
-            "d29yZF9hbHRlcm5hdGl2ZXMYBSADKAsyGy5vbmRld28uczJ0LldvcmRBbHRl",
-            "cm5hdGl2ZSIzCg9Xb3JkQWx0ZXJuYXRpdmUSDAoEd29yZBgBIAEoCRISCgpj",
-            "b25maWRlbmNlGAIgASgCIo4BChdUcmFuc2NyaWJlU3RyZWFtUmVxdWVzdBIT",
-            "CgthdWRpb19jaHVuaxgBIAEoDBIVCg1lbmRfb2Zfc3RyZWFtGAIgASgIEjMK",
-            "BmNvbmZpZxgDIAEoCzIjLm9uZGV3by5zMnQuVHJhbnNjcmliZVJlcXVlc3RD",
-            "b25maWcSEgoKbXV0ZV9hdWRpbxgEIAEoCCKkAgoYVHJhbnNjcmliZVN0cmVh",
-            "bVJlc3BvbnNlEjEKDnRyYW5zY3JpcHRpb25zGAEgAygLMhkub25kZXdvLnMy",
-            "dC5UcmFuc2NyaXB0aW9uEgwKBHRpbWUYAiABKAISDQoFZmluYWwYAyABKAgS",
-            "FAoMcmV0dXJuX2F1ZGlvGAQgASgIEg0KBWF1ZGlvGAUgASgMEhcKD3V0dGVy",
-            "YW5jZV9zdGFydBgGIAEoCBISCgphdWRpb191dWlkGAcgASgJEh8KF2VuZF9v",
-            "Zl9zcGVlY2hfY2FuZGlkYXRlGAkgASgIEjUKBmNvbmZpZxgIIAEoCzIjLm9u",
-            "ZGV3by5zMnQuVHJhbnNjcmliZVJlcXVlc3RDb25maWdIAEIOCgxvbmVvZl9j",
-            "b25maWciYAoVVHJhbnNjcmliZUZpbGVSZXF1ZXN0EhIKCmF1ZGlvX2ZpbGUY",
-            "ASABKAwSMwoGY29uZmlnGAIgASgLMiMub25kZXdvLnMydC5UcmFuc2NyaWJl",
-            "UmVxdWVzdENvbmZpZyJtChZUcmFuc2NyaWJlRmlsZVJlc3BvbnNlEjEKDnRy",
-            "YW5zY3JpcHRpb25zGAEgAygLMhkub25kZXdvLnMydC5UcmFuc2NyaXB0aW9u",
-            "EgwKBHRpbWUYAiABKAISEgoKYXVkaW9fdXVpZBgDIAEoCSIbCg1TMnRQaXBl",
-            "bGluZUlkEgoKAmlkGAEgASgJIm8KF0xpc3RTMnRQaXBlbGluZXNSZXF1ZXN0",
-            "EhEKCWxhbmd1YWdlcxgBIAMoCRIXCg9waXBlbGluZV9vd25lcnMYAiADKAkS",
-            "DwoHZG9tYWlucxgDIAMoCRIXCg9yZWdpc3RlcmVkX29ubHkYBCABKAgiUwoY",
-            "TGlzdFMydFBpcGVsaW5lc1Jlc3BvbnNlEjcKEHBpcGVsaW5lX2NvbmZpZ3MY",
-            "ASADKAsyHS5vbmRld28uczJ0LlNwZWVjaDJUZXh0Q29uZmlnIkMKF0xpc3RT",
-            "MnRMYW5ndWFnZXNSZXF1ZXN0Eg8KB2RvbWFpbnMYASADKAkSFwoPcGlwZWxp",
-            "bmVfb3duZXJzGAIgAygJIi0KGExpc3RTMnRMYW5ndWFnZXNSZXNwb25zZRIR",
-            "CglsYW5ndWFnZXMYASADKAkiQwoVTGlzdFMydERvbWFpbnNSZXF1ZXN0EhEK",
-            "CWxhbmd1YWdlcxgBIAMoCRIXCg9waXBlbGluZV9vd25lcnMYAiADKAkiKQoW",
-            "TGlzdFMydERvbWFpbnNSZXNwb25zZRIPCgdkb21haW5zGAEgAygJIiwKGVMy",
-            "dEdldFNlcnZpY2VJbmZvUmVzcG9uc2USDwoHdmVyc2lvbhgBIAEoCSLlAgoR",
-            "U3BlZWNoMlRleHRDb25maWcSCgoCaWQYASABKAkSLwoLZGVzY3JpcHRpb24Y",
-            "AiABKAsyGi5vbmRld28uczJ0LlMydERlc2NyaXB0aW9uEg4KBmFjdGl2ZRgD",
-            "IAEoCBIrCglpbmZlcmVuY2UYBCABKAsyGC5vbmRld28uczJ0LlMydEluZmVy",
-            "ZW5jZRI1ChBzdHJlYW1pbmdfc2VydmVyGAUgASgLMhsub25kZXdvLnMydC5T",
-            "dHJlYW1pbmdTZXJ2ZXISRAoYdm9pY2VfYWN0aXZpdHlfZGV0ZWN0aW9uGAYg",
-            "ASgLMiIub25kZXdvLnMydC5Wb2ljZUFjdGl2aXR5RGV0ZWN0aW9uEjMKD3Bv",
-            "c3RfcHJvY2Vzc2luZxgHIAEoCzIaLm9uZGV3by5zMnQuUG9zdFByb2Nlc3Np",
-            "bmcSJAoHbG9nZ2luZxgIIAEoCzITLm9uZGV3by5zMnQuTG9nZ2luZyJcCg5T",
-            "MnREZXNjcmlwdGlvbhIQCghsYW5ndWFnZRgBIAEoCRIWCg5waXBlbGluZV9v",
-            "d25lchgCIAEoCRIOCgZkb21haW4YAyABKAkSEAoIY29tbWVudHMYBCABKAki",
-            "sQEKDFMydEluZmVyZW5jZRIzCg9hY291c3RpY19tb2RlbHMYASABKAsyGi5v",
-            "bmRld28uczJ0LkFjb3VzdGljTW9kZWxzEjMKD2xhbmd1YWdlX21vZGVscxgC",
-            "IAEoCzIaLm9uZGV3by5zMnQuTGFuZ3VhZ2VNb2RlbHMSNwoRaW5mZXJlbmNl",
-            "X2JhY2tlbmQYAyABKA4yHC5vbmRld28uczJ0LkluZmVyZW5jZUJhY2tlbmQi",
-            "lgQKDkFjb3VzdGljTW9kZWxzEgwKBHR5cGUYASABKAkSJAoHd2F2MnZlYxgC",
-            "IAEoCzITLm9uZGV3by5zMnQuV2F2MlZlYxIxCg53YXYydmVjX3RyaXRvbhgD",
-            "IAEoCzIZLm9uZGV3by5zMnQuV2F2MlZlY1RyaXRvbhIkCgd3aGlzcGVyGAQg",
-            "ASgLMhMub25kZXdvLnMydC5XaGlzcGVyEjEKDndoaXNwZXJfdHJpdG9uGAUg",
-            "ASgLMhkub25kZXdvLnMydC5XaGlzcGVyVHJpdG9uEkMKGHMydF9jbG91ZF9z",
-            "ZXJ2aWNlX2FtYXpvbhgGIAEoCzIhLm9uZGV3by5zMnQuUzJ0Q2xvdWRTZXJ2",
-            "aWNlQW1hem9uEkcKGnMydF9jbG91ZF9zZXJ2aWNlX2RlZXBncmFtGAcgASgL",
-            "MiMub25kZXdvLnMydC5TMnRDbG91ZFNlcnZpY2VEZWVwZ3JhbRJDChhzMnRf",
-            "Y2xvdWRfc2VydmljZV9nb29nbGUYCCABKAsyIS5vbmRld28uczJ0LlMydENs",
-            "b3VkU2VydmljZUdvb2dsZRJJChtzMnRfY2xvdWRfc2VydmljZV9taWNyb3Nv",
-            "ZnQYCSABKAsyJC5vbmRld28uczJ0LlMydENsb3VkU2VydmljZU1pY3Jvc29m",
-            "dBImCghwYXJha2VldBgKIAEoCzIULm9uZGV3by5zMnQuUGFyYWtlZXQizQEK",
-            "FVMydENsb3VkU2VydmljZUFtYXpvbhIQCghsYW5ndWFnZRgBIAEoCRIbChNz",
-            "dHJlYW1pbmdfYXZhaWxhYmxlGAIgASgIEiwKJGVuYWJsZV9wYXJ0aWFsX3Jl",
-            "c3VsdHNfc3RhYmlsaXphdGlvbhgDIAEoCBIhChlwYXJ0aWFsX3Jlc3VsdHNf",
-            "c3RhYmlsaXR5GAQgASgJEhsKE2xhbmd1YWdlX21vZGVsX25hbWUYBSABKAkS",
-            "FwoPdm9jYWJ1bGFyeV9uYW1lGAYgASgJIqMBChdTMnRDbG91ZFNlcnZpY2VE",
-            "ZWVwZ3JhbRISCgptb2RlbF9uYW1lGAEgASgJEhAKCGxhbmd1YWdlGAIgASgJ",
-            "EhEKCXB1bmN0dWF0ZRgDIAEoCBIUCgxzbWFydF9mb3JtYXQYBCABKAgSEAoI",
-            "bnVtZXJhbHMYBSABKAgSFAoMbWVhc3VyZW1lbnRzGAYgASgIEhEKCWRpY3Rh",
-            "dGlvbhgHIAEoCCLhAQoVUzJ0Q2xvdWRTZXJ2aWNlR29vZ2xlEhIKCm1vZGVs",
-            "X25hbWUYASABKAkSEAoIbGFuZ3VhZ2UYAiABKAkSJAocZW5hYmxlX2F1dG9t",
-            "YXRpY19wdW5jdHVhdGlvbhgDIAEoCBIgChhlbmFibGVfd29yZF90aW1lX29m",
-            "ZnNldHMYBCABKAgSHgoWZW5hYmxlX3dvcmRfY29uZmlkZW5jZRgFIAEoCBIg",
-            "Chh0cmFuc2NyaXB0X25vcm1hbGl6YXRpb24YBiABKAgSGAoQbWF4X2FsdGVy",
-            "bmF0aXZlcxgHIAEoBSJ0ChhTMnRDbG91ZFNlcnZpY2VNaWNyb3NvZnQSEAoI",
-            "bGFuZ3VhZ2UYASABKAkSIgoadXNlX2Zhc3RfdHJhbnNjcmlwdGlvbl9hcGkY",
-            "AiABKAgSIgoadXNlX2RldGFpbGVkX291dHB1dF9mb3JtYXQYAyABKAgiTgoH",
-            "V2hpc3BlchISCgptb2RlbF9wYXRoGAEgASgJEg8KB3VzZV9ncHUYAiABKAgS",
-            "EAoIbGFuZ3VhZ2UYAyABKAkSDAoEdGFzaxgEIAEoCSLWAQoNV2hpc3BlclRy",
-            "aXRvbhIWCg5wcm9jZXNzb3JfcGF0aBgBIAEoCRIZChF0cml0b25fbW9kZWxf",
-            "bmFtZRgCIAEoCRIcChR0cml0b25fbW9kZWxfdmVyc2lvbhgDIAEoCRIcChRj",
-            "aGVja19zdGF0dXNfdGltZW91dBgEIAEoAxIQCghsYW5ndWFnZRgFIAEoCRIM",
-            "CgR0YXNrGAYgASgJEhoKEnRyaXRvbl9zZXJ2ZXJfaG9zdBgHIAEoCRIaChJ0",
-            "cml0b25fc2VydmVyX3BvcnQYCCABKAMiLgoHV2F2MlZlYxISCgptb2RlbF9w",
-            "YXRoGAEgASgJEg8KB3VzZV9ncHUYAiABKAgitgEKDVdhdjJWZWNUcml0b24S",
-            "FgoOcHJvY2Vzc29yX3BhdGgYASABKAkSGQoRdHJpdG9uX21vZGVsX25hbWUY",
-            "AiABKAkSHAoUdHJpdG9uX21vZGVsX3ZlcnNpb24YAyABKAkSHAoUY2hlY2tf",
-            "c3RhdHVzX3RpbWVvdXQYBCABKAMSGgoSdHJpdG9uX3NlcnZlcl9ob3N0GAUg",
-            "ASgJEhoKEnRyaXRvbl9zZXJ2ZXJfcG9ydBgGIAEoAyKZAQoIUGFyYWtlZXQS",
-            "GQoRdHJpdG9uX21vZGVsX25hbWUYASABKAkSHAoUdHJpdG9uX21vZGVsX3Zl",
-            "cnNpb24YAiABKAkSHAoUY2hlY2tfc3RhdHVzX3RpbWVvdXQYAyABKAMSGgoS",
-            "dHJpdG9uX3NlcnZlcl9ob3N0GAQgASgJEhoKEnRyaXRvbl9zZXJ2ZXJfcG9y",
-            "dBgFIAEoAyIlCgdQdEZpbGVzEgwKBHBhdGgYASABKAkSDAoEc3RlcBgCIAEo",
-            "CSIYCghDa3B0RmlsZRIMCgRwYXRoGAEgASgJIogBCg5MYW5ndWFnZU1vZGVs",
-            "cxIMCgRwYXRoGAEgASgJEhEKCWJlYW1fc2l6ZRgCIAEoAxISCgpkZWZhdWx0",
-            "X2xtGAMgASgJEiAKGGJlYW1fc2VhcmNoX3Njb3Jlcl9hbHBoYRgEIAEoAhIf",
-            "ChdiZWFtX3NlYXJjaF9zY29yZXJfYmV0YRgFIAEoAiKRAQoPU3RyZWFtaW5n",
-            "U2VydmVyEgwKBGhvc3QYASABKAkSDAoEcG9ydBgCIAEoAxIUCgxvdXRwdXRf",
-            "c3R5bGUYAyABKAkSTAocc3RyZWFtaW5nX3NwZWVjaF9yZWNvZ25pdGlvbhgE",
-            "IAEoCzImLm9uZGV3by5zMnQuU3RyZWFtaW5nU3BlZWNoUmVjb2duaXRpb24i",
-            "1gIKGlN0cmVhbWluZ1NwZWVjaFJlY29nbml0aW9uEiEKFHRyYW5zY3JpYmVf",
-            "bm90X2ZpbmFsGAEgASgISACIAQESFwoPZGVjb2RpbmdfbWV0aG9kGAIgASgJ",
-            "EhUKDXNhbXBsaW5nX3JhdGUYAyABKAMSHAoUbWluX2F1ZGlvX2NodW5rX3Np",
-            "emUYBCABKAMSGgoSbmV4dF9jaHVua190aW1lb3V0GAUgASgCEjgKDnR1cm5f",
-            "ZGV0ZWN0aW9uGAYgASgLMiAub25kZXdvLnMydC5UdXJuRGV0ZWN0aW9uT3B0",
-            "aW9ucxIwCiN0cmFuc2NyaWJlX25vdF9maW5hbF9wZXJpb2Rfc2Vjb25kcxgH",
-            "IAEoAkgBiAEBQhcKFV90cmFuc2NyaWJlX25vdF9maW5hbEImCiRfdHJhbnNj",
-            "cmliZV9ub3RfZmluYWxfcGVyaW9kX3NlY29uZHMi3QgKFFR1cm5EZXRlY3Rp",
-            "b25PcHRpb25zEhMKBmFjdGl2ZRgBIAEoCEgBiAEBEiYKGWZ1bGxfdXR0ZXJh",
-            "bmNlX2RlcGxveW1lbnQYAiABKAhIAogBARItChx0dXJuX2RldGVjdGlvbl9z",
-            "eXN0ZW1fcHJvbXB0GAMgASgJQgIYAUgDiAEBEisKGnR1cm5fZGV0ZWN0aW9u",
-            "X3VzZXJfcHJvbXB0GAQgASgJQgIYAUgEiAEBElAKIXR1cm5fZGV0ZWN0aW9u",
-            "X2xsbV9vcGVuYWlfb3B0aW9ucxgFIAEoCzIcLm9uZGV3by5zMnQuT3BlbmFp",
-            "TGxtT3B0aW9uc0ICGAFIBYgBARIrCh5pbmNvbXBsZXRlX21heF9zaWxlbmNl",
-            "X3NlY29uZHMYBiABKAJIBogBARJeCiN0dXJuX2RldGVjdGlvbl9jb252ZXJz",
-            "YXRpb25fY29udGV4dBgHIAEoCzIsLm9uZGV3by5zMnQuVHVybkRldGVjdGlv",
-            "bkNvbnZlcnNhdGlvbkNvbnRleHRIB4gBARJSCh90dXJuX2RldGVjdGlvbl9j",
-            "aGF0X2xsbV9vcHRpb25zGAggASgLMicub25kZXdvLnMydC5UdXJuRGV0ZWN0",
-            "aW9uQ2hhdExsbU9wdGlvbnNIABJoCit0dXJuX2RldGVjdGlvbl9lbmRfb2Zf",
-            "dXR0ZXJhbmNlX2xsbV9vcHRpb25zGAkgASgLMjEub25kZXdvLnMydC5UdXJu",
-            "RGV0ZWN0aW9uRW5kT2ZVdHRlcmFuY2VMbG1PcHRpb25zSAASVAogdHVybl9k",
-            "ZXRlY3Rpb25fb25kZXdvX2RlX29wdGlvbnMYCiABKAsyKC5vbmRld28uczJ0",
-            "LlR1cm5EZXRlY3Rpb25PbmRld29EZU9wdGlvbnNIABJhCid0dXJuX2RldGVj",
-            "dGlvbl9vbmRld29fZGVfZnVzaW9uX29wdGlvbnMYCyABKAsyLi5vbmRld28u",
-            "czJ0LlR1cm5EZXRlY3Rpb25PbmRld29EZUZ1c2lvbk9wdGlvbnNIABJlCil0",
-            "dXJuX2RldGVjdGlvbl9waXBlY2F0X3NtYXJ0X3R1cm5fb3B0aW9ucxgMIAEo",
-            "CzIwLm9uZGV3by5zMnQuVHVybkRldGVjdGlvblBpcGVjYXRTbWFydFR1cm5P",
-            "cHRpb25zSABCFQoTb25lb2ZfdHVybl9kZXRlY3RvckIJCgdfYWN0aXZlQhwK",
-            "Gl9mdWxsX3V0dGVyYW5jZV9kZXBsb3ltZW50Qh8KHV90dXJuX2RldGVjdGlv",
-            "bl9zeXN0ZW1fcHJvbXB0Qh0KG190dXJuX2RldGVjdGlvbl91c2VyX3Byb21w",
-            "dEIkCiJfdHVybl9kZXRlY3Rpb25fbGxtX29wZW5haV9vcHRpb25zQiEKH19p",
-            "bmNvbXBsZXRlX21heF9zaWxlbmNlX3NlY29uZHNCJgokX3R1cm5fZGV0ZWN0",
-            "aW9uX2NvbnZlcnNhdGlvbl9jb250ZXh0IssBChtUdXJuRGV0ZWN0aW9uQ2hh",
-            "dExsbU9wdGlvbnMSPQoSb3BlbmFpX2xsbV9vcHRpb25zGAEgASgLMhwub25k",
-            "ZXdvLnMydC5PcGVuYWlMbG1PcHRpb25zSACIAQESGgoNc3lzdGVtX3Byb21w",
-            "dBgCIAEoCUgBiAEBEhgKC3VzZXJfcHJvbXB0GAMgASgJSAKIAQFCFQoTX29w",
-            "ZW5haV9sbG1fb3B0aW9uc0IQCg5fc3lzdGVtX3Byb21wdEIOCgxfdXNlcl9w",
-            "cm9tcHQirQMKJVR1cm5EZXRlY3Rpb25FbmRPZlV0dGVyYW5jZUxsbU9wdGlv",
-            "bnMSPQoSb3BlbmFpX2xsbV9vcHRpb25zGAEgASgLMhwub25kZXdvLnMydC5P",
-            "cGVuYWlMbG1PcHRpb25zSACIAQESLgohZW5kX29mX3R1cm5fcHJvYmFiaWxp",
-            "dHlfdGhyZXNob2xkGAIgASgCSAGIAQESSgoZdHVybl9kZXRlY3Rpb25faG9s",
-            "ZF9iYW5kcxgDIAEoCzIiLm9uZGV3by5zMnQuVHVybkRldGVjdGlvbkhvbGRC",
-            "YW5kc0gCiAEBEiAKE3VuY2VydGFpbl9taW5fd29yZHMYBCABKA1IA4gBARIe",
-            "ChFleGFjdF9wcm9iYWJpbGl0eRgFIAEoCEgEiAEBQhUKE19vcGVuYWlfbGxt",
-            "X29wdGlvbnNCJAoiX2VuZF9vZl90dXJuX3Byb2JhYmlsaXR5X3RocmVzaG9s",
-            "ZEIcChpfdHVybl9kZXRlY3Rpb25faG9sZF9iYW5kc0IWChRfdW5jZXJ0YWlu",
-            "X21pbl93b3Jkc0IUChJfZXhhY3RfcHJvYmFiaWxpdHkiygEKHFR1cm5EZXRl",
-            "Y3Rpb25PbmRld29EZU9wdGlvbnMSPQoSb3BlbmFpX2xsbV9vcHRpb25zGAEg",
-            "ASgLMhwub25kZXdvLnMydC5PcGVuYWlMbG1PcHRpb25zSACIAQESLgohZW5k",
-            "X29mX3R1cm5fcHJvYmFiaWxpdHlfdGhyZXNob2xkGAIgASgCSAGIAQFCFQoT",
-            "X29wZW5haV9sbG1fb3B0aW9uc0IkCiJfZW5kX29mX3R1cm5fcHJvYmFiaWxp",
-            "dHlfdGhyZXNob2xkItABCiJUdXJuRGV0ZWN0aW9uT25kZXdvRGVGdXNpb25P",
-            "cHRpb25zEj0KEm9wZW5haV9sbG1fb3B0aW9ucxgBIAEoCzIcLm9uZGV3by5z",
-            "MnQuT3BlbmFpTGxtT3B0aW9uc0gAiAEBEi4KIWVuZF9vZl90dXJuX3Byb2Jh",
-            "YmlsaXR5X3RocmVzaG9sZBgCIAEoAkgBiAEBQhUKE19vcGVuYWlfbGxtX29w",
-            "dGlvbnNCJAoiX2VuZF9vZl90dXJuX3Byb2JhYmlsaXR5X3RocmVzaG9sZCL8",
-            "AgokVHVybkRldGVjdGlvblBpcGVjYXRTbWFydFR1cm5PcHRpb25zEhcKCm1v",
-            "ZGVsX25hbWUYASABKAlIAIgBARIfChJ0cml0b25fc2VydmVyX2hvc3QYAiAB",
-            "KAlIAYgBARIfChJ0cml0b25fc2VydmVyX3BvcnQYAyABKANIAogBARIeChFt",
-            "YXhfYXVkaW9fc2Vjb25kcxgEIAEoAkgDiAEBEhwKD3RpbWVvdXRfc2Vjb25k",
-            "cxgFIAEoAkgEiAEBEi4KIWVuZF9vZl90dXJuX3Byb2JhYmlsaXR5X3RocmVz",
-            "aG9sZBgGIAEoAkgFiAEBQg0KC19tb2RlbF9uYW1lQhUKE190cml0b25fc2Vy",
-            "dmVyX2hvc3RCFQoTX3RyaXRvbl9zZXJ2ZXJfcG9ydEIUChJfbWF4X2F1ZGlv",
-            "X3NlY29uZHNCEgoQX3RpbWVvdXRfc2Vjb25kc0IkCiJfZW5kX29mX3R1cm5f",
-            "cHJvYmFiaWxpdHlfdGhyZXNob2xkIm4KIFR1cm5EZXRlY3Rpb25Db252ZXJz",
-            "YXRpb25Db250ZXh0EkoKHHR1cm5fZGV0ZWN0aW9uX2NvbnRleHRfdHVybnMY",
-            "ASADKAsyJC5vbmRld28uczJ0LlR1cm5EZXRlY3Rpb25Db250ZXh0VHVybiKi",
-            "AQoYVHVybkRldGVjdGlvbkNvbnRleHRUdXJuEjcKBHJvbGUYASABKA4yKS5v",
-            "bmRld28uczJ0LlR1cm5EZXRlY3Rpb25Db250ZXh0VHVybi5Sb2xlEgwKBHRl",
-            "eHQYAiABKAkiPwoEUm9sZRIUChBST0xFX1VOU1BFQ0lGSUVEEAASDQoJUk9M",
-            "RV9VU0VSEAESEgoOUk9MRV9BU1NJU1RBTlQQAiJeChZUdXJuRGV0ZWN0aW9u",
-            "SG9sZEJhbmRzEkQKGXR1cm5fZGV0ZWN0aW9uX2hvbGRfYmFuZHMYASADKAsy",
-            "IS5vbmRld28uczJ0LlR1cm5EZXRlY3Rpb25Ib2xkQmFuZCJPChVUdXJuRGV0",
-            "ZWN0aW9uSG9sZEJhbmQSGQoRdXBwZXJfcHJvYmFiaWxpdHkYASABKAISGwoT",
-            "bWF4X3NpbGVuY2Vfc2Vjb25kcxgCIAEoAiLeDQoQT3BlbmFpTGxtT3B0aW9u",
-            "cxIUCgdhcGlfa2V5GAEgASgJSACIAQESGQoMb3JnYW5pemF0aW9uGAIgASgJ",
-            "SAGIAQESFAoHcHJvamVjdBgDIAEoCUgCiAEBEhsKDndlYmhvb2tfc2VjcmV0",
-            "GAQgASgJSAOIAQESFQoIYmFzZV91cmwYBSABKAlIBIgBARIfChJ3ZWJzb2Nr",
-            "ZXRfYmFzZV91cmwYBiABKAlIBYgBARIUCgd0aW1lb3V0GAcgASgCSAaIAQES",
-            "GAoLbWF4X3JldHJpZXMYCCABKAVIB4gBARJJCg9kZWZhdWx0X2hlYWRlcnMY",
-            "CSADKAsyMC5vbmRld28uczJ0Lk9wZW5haUxsbU9wdGlvbnMuRGVmYXVsdEhl",
-            "YWRlcnNFbnRyeRIzCg1kZWZhdWx0X3F1ZXJ5GAogASgLMhcuZ29vZ2xlLnBy",
-            "b3RvYnVmLlN0cnVjdEgIiAEBEicKGnN0cmljdF9yZXNwb25zZV92YWxpZGF0",
-            "aW9uGAsgASgISAmIAQESDQoFbW9kZWwYDCABKAkSHgoRZnJlcXVlbmN5X3Bl",
-            "bmFsdHkYDSABKAJICogBARI/Cgpsb2dpdF9iaWFzGA4gAygLMisub25kZXdv",
-            "LnMydC5PcGVuYWlMbG1PcHRpb25zLkxvZ2l0Qmlhc0VudHJ5EhUKCGxvZ3By",
-            "b2JzGA8gASgISAuIAQESIgoVbWF4X2NvbXBsZXRpb25fdG9rZW5zGBAgASgF",
-            "SAyIAQESFwoKbWF4X3Rva2VucxgRIAEoBUgNiAEBEi4KCG1ldGFkYXRhGBIg",
-            "ASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdEgOiAEBEg4KAW4YEyABKAVI",
-            "D4gBARIdChBwcmVzZW5jZV9wZW5hbHR5GBQgASgCSBCIAQESHQoQcHJvbXB0",
-            "X2NhY2hlX2tleRgVIAEoCUgRiAEBEjoKEHJlYXNvbmluZ19lZmZvcnQYFiAB",
-            "KA4yGy5vbmRld28uczJ0LlJlYXNvbmluZ0VmZm9ydEgSiAEBEhEKBHNlZWQY",
-            "FyABKANIE4gBARIyCgxzZXJ2aWNlX3RpZXIYGCABKA4yFy5vbmRld28uczJ0",
-            "LlNlcnZpY2VUaWVySBSIAQESDAoEc3RvcBgZIAMoCRISCgVzdG9yZRgaIAEo",
-            "CEgViAEBEhgKC3RlbXBlcmF0dXJlGBsgASgCSBaIAQESGQoMdG9wX2xvZ3By",
-            "b2JzGBwgASgFSBeIAQESEgoFdG9wX3AYHSABKAJIGIgBARIRCgR1c2VyGB4g",
-            "ASgJSBmIAQESLQoJdmVyYm9zaXR5GB8gASgOMhUub25kZXdvLnMydC5WZXJi",
-            "b3NpdHlIGogBARIzCg1leHRyYV9oZWFkZXJzGCAgASgLMhcuZ29vZ2xlLnBy",
-            "b3RvYnVmLlN0cnVjdEgbiAEBEjEKC2V4dHJhX3F1ZXJ5GCEgASgLMhcuZ29v",
-            "Z2xlLnByb3RvYnVmLlN0cnVjdEgciAEBEjAKCmV4dHJhX2JvZHkYIiABKAsy",
-            "Fy5nb29nbGUucHJvdG9idWYuU3RydWN0SB2IAQEaNQoTRGVmYXVsdEhlYWRl",
-            "cnNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBGjAKDkxv",
-            "Z2l0Qmlhc0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgCIAEoBToCOAFC",
-            "CgoIX2FwaV9rZXlCDwoNX29yZ2FuaXphdGlvbkIKCghfcHJvamVjdEIRCg9f",
-            "d2ViaG9va19zZWNyZXRCCwoJX2Jhc2VfdXJsQhUKE193ZWJzb2NrZXRfYmFz",
-            "ZV91cmxCCgoIX3RpbWVvdXRCDgoMX21heF9yZXRyaWVzQhAKDl9kZWZhdWx0",
-            "X3F1ZXJ5Qh0KG19zdHJpY3RfcmVzcG9uc2VfdmFsaWRhdGlvbkIUChJfZnJl",
-            "cXVlbmN5X3BlbmFsdHlCCwoJX2xvZ3Byb2JzQhgKFl9tYXhfY29tcGxldGlv",
-            "bl90b2tlbnNCDQoLX21heF90b2tlbnNCCwoJX21ldGFkYXRhQgQKAl9uQhMK",
-            "EV9wcmVzZW5jZV9wZW5hbHR5QhMKEV9wcm9tcHRfY2FjaGVfa2V5QhMKEV9y",
-            "ZWFzb25pbmdfZWZmb3J0QgcKBV9zZWVkQg8KDV9zZXJ2aWNlX3RpZXJCCAoG",
-            "X3N0b3JlQg4KDF90ZW1wZXJhdHVyZUIPCg1fdG9wX2xvZ3Byb2JzQggKBl90",
-            "b3BfcEIHCgVfdXNlckIMCgpfdmVyYm9zaXR5QhAKDl9leHRyYV9oZWFkZXJz",
-            "Qg4KDF9leHRyYV9xdWVyeUINCgtfZXh0cmFfYm9keSKSAgoWVm9pY2VBY3Rp",
-            "dml0eURldGVjdGlvbhIOCgZhY3RpdmUYASABKAkSFQoNc2FtcGxpbmdfcmF0",
-            "ZRgCIAEoAxImCghweWFubm90ZRgDIAEoCzIULm9uZGV3by5zMnQuUHlhbm5v",
-            "dGUSIgoGc2lsZXJvGAQgASgLMhIub25kZXdvLnMydC5TaWxlcm8SLwoNd2Vz",
-            "cGVha2VyX3RzZBgFIAEoCzIYLm9uZGV3by5zMnQuV2VzcGVha2VyVHNkEikK",
-            "CnZhZF9tZXRob2QYBiABKA4yFS5vbmRld28uczJ0LlZhZE1ldGhvZBIpCgp0",
-            "c2RfbWV0aG9kGAcgASgOMhUub25kZXdvLnMydC5Uc2RNZXRob2QioQEKCFB5",
-            "YW5ub3RlEhIKCm1vZGVsX25hbWUYASABKAkSFgoObWluX2F1ZGlvX3NpemUY",
-            "AiABKAMSGAoQbWluX2R1cmF0aW9uX29mZhgDIAEoAhIXCg9taW5fZHVyYXRp",
-            "b25fb24YBCABKAISGgoSdHJpdG9uX3NlcnZlcl9ob3N0GAUgASgJEhoKEnRy",
-            "aXRvbl9zZXJ2ZXJfcG9ydBgGIAEoAyLCAgoGU2lsZXJvEhIKCm1vZGVsX25h",
-            "bWUYASABKAkSFgoObWluX2F1ZGlvX3NpemUYAiABKAMSFgoJdGhyZXNob2xk",
-            "GAMgASgCSACIAQESIwoWbWluX3NwZWVjaF9kdXJhdGlvbl9tcxgEIAEoAkgB",
-            "iAEBEiQKF21pbl9zaWxlbmNlX2R1cmF0aW9uX21zGAUgASgCSAKIAQESGgoN",
-            "c3BlZWNoX3BhZF9tcxgGIAEoAkgDiAEBEhoKEnRyaXRvbl9zZXJ2ZXJfaG9z",
-            "dBgHIAEoCRIaChJ0cml0b25fc2VydmVyX3BvcnQYCCABKANCDAoKX3RocmVz",
-            "aG9sZEIZChdfbWluX3NwZWVjaF9kdXJhdGlvbl9tc0IaChhfbWluX3NpbGVu",
-            "Y2VfZHVyYXRpb25fbXNCEAoOX3NwZWVjaF9wYWRfbXMi+AEKDFdlc3BlYWtl",
-            "clRzZBIOCgZhY3RpdmUYASABKAgSEgoKbW9kZWxfbmFtZRgCIAEoCRIaChJ0",
-            "cml0b25fc2VydmVyX2hvc3QYAyABKAkSGgoSdHJpdG9uX3NlcnZlcl9wb3J0",
-            "GAQgASgDEiEKFHNpbWlsYXJpdHlfdGhyZXNob2xkGAUgASgCSACIAQESHQoQ",
-            "bWluX2F1ZGlvX2xlbmd0aBgGIAEoAkgBiAEBEhwKFHJlZmVyZW5jZV9tYXhf",
-            "bGVuZ3RoGAcgASgCQhcKFV9zaW1pbGFyaXR5X3RocmVzaG9sZEITChFfbWlu",
-            "X2F1ZGlvX2xlbmd0aCJXCg5Qb3N0UHJvY2Vzc2luZxIQCghwaXBlbGluZRgB",
-            "IAMoCRIzCg9wb3N0X3Byb2Nlc3NvcnMYAiABKAsyGi5vbmRld28uczJ0LlBv",
-            "c3RQcm9jZXNzb3JzIq0BCg5Qb3N0UHJvY2Vzc29ycxInCglzeW1fc3BlbGwY",
-            "ASABKAsyFC5vbmRld28uczJ0LlN5bVNwZWxsEjMKDW5vcm1hbGl6YXRpb24Y",
-            "AiABKAsyHC5vbmRld28uczJ0LlMydE5vcm1hbGl6YXRpb24SPQoTbGxtX3Bv",
-            "c3RfcHJvY2Vzc2luZxgDIAEoCzIgLm9uZGV3by5zMnQuUzJ0TGxtUG9zdFBy",
-            "b2Nlc3NpbmciWgoIU3ltU3BlbGwSEQoJZGljdF9wYXRoGAEgASgJEiQKHG1h",
-            "eF9kaWN0aW9uYXJ5X2VkaXRfZGlzdGFuY2UYAiABKAMSFQoNcHJlZml4X2xl",
-            "bmd0aBgDIAEoAyI2ChBTMnROb3JtYWxpemF0aW9uEhAKCGxhbmd1YWdlGAEg",
-            "ASgJEhAKCHBpcGVsaW5lGAIgAygJIokOChRTMnRMbG1Qb3N0UHJvY2Vzc2lu",
-            "ZxJRCiZzMnRfbGxtX3Bvc3RfcHJvY2Vzc2luZ19vcGVuYWlfb3B0aW9ucxgB",
-            "IAEoCzIcLm9uZGV3by5zMnQuT3BlbmFpTGxtT3B0aW9uc0gAiAEBEjIKJXMy",
-            "dF9sbG1fcG9zdF9wcm9jZXNzaW5nX3N5c3RlbV9wcm9tcHQYAiABKAlIAYgB",
-            "ARIyCiVzMnRfbGxtX3Bvc3RfcHJvY2Vzc2luZ19lbmRpbmdfcHJvbXB0GAMg",
-            "ASgJSAKIAQESYwomczJ0X2xsbV9wb3N0X3Byb2Nlc3NpbmdfY2FzaW5nX29w",
-            "dGlvbnMYBCABKAsyLi5vbmRld28uczJ0LlMydExsbVBvc3RQcm9jZXNzaW5n",
-            "U3ViVGFza09wdGlvbnNIA4gBARJoCitzMnRfbGxtX3Bvc3RfcHJvY2Vzc2lu",
-            "Z19wdW5jdHVhdGlvbl9vcHRpb25zGAUgASgLMi4ub25kZXdvLnMydC5TMnRM",
-            "bG1Qb3N0UHJvY2Vzc2luZ1N1YlRhc2tPcHRpb25zSASIAQEScAozczJ0X2xs",
-            "bV9wb3N0X3Byb2Nlc3Npbmdfc3BlbGxpbmdfY29ycmVjdGlvbl9vcHRpb25z",
-            "GAYgASgLMi4ub25kZXdvLnMydC5TMnRMbG1Qb3N0UHJvY2Vzc2luZ1N1YlRh",
-            "c2tPcHRpb25zSAWIAQEScAozczJ0X2xsbV9wb3N0X3Byb2Nlc3Npbmdfc2Vt",
-            "YW50aWNfY29ycmVjdGlvbl9vcHRpb25zGAcgASgLMi4ub25kZXdvLnMydC5T",
-            "MnRMbG1Qb3N0UHJvY2Vzc2luZ1N1YlRhc2tPcHRpb25zSAaIAQESbAorczJ0",
-            "X2xsbV9wb3N0X3Byb2Nlc3NpbmdfdHJhbnNsYXRpb25fb3B0aW9ucxgIIAEo",
-            "CzIyLm9uZGV3by5zMnQuUzJ0TGxtUG9zdFByb2Nlc3NpbmdUcmFuc2xhdGlv",
-            "bk9wdGlvbnNIB4gBARJ/CjVzMnRfbGxtX3Bvc3RfcHJvY2Vzc2luZ19pbnZl",
-            "cnNlX25vcm1hbGl6YXRpb25fb3B0aW9ucxgJIAEoCzI7Lm9uZGV3by5zMnQu",
-            "UzJ0TGxtUG9zdFByb2Nlc3NpbmdJbnZlcnNlTm9ybWFsaXphdGlvbk9wdGlv",
-            "bnNICIgBARJwCi1zMnRfbGxtX3Bvc3RfcHJvY2Vzc2luZ19ub3JtYWxpemF0",
-            "aW9uX29wdGlvbnMYCiABKAsyNC5vbmRld28uczJ0LlMydExsbVBvc3RQcm9j",
-            "ZXNzaW5nTm9ybWFsaXphdGlvbk9wdGlvbnNICYgBARJwCi1zMnRfbGxtX3Bv",
-            "c3RfcHJvY2Vzc2luZ19zdW1tYXJpemF0aW9uX29wdGlvbnMYCyABKAsyNC5v",
-            "bmRld28uczJ0LlMydExsbVBvc3RQcm9jZXNzaW5nU3VtbWFyaXphdGlvbk9w",
-            "dGlvbnNICogBARJoCitzMnRfbGxtX3Bvc3RfcHJvY2Vzc2luZ191c2VyX3By",
-            "b21wdF9vcHRpb25zGAwgASgLMi4ub25kZXdvLnMydC5TMnRMbG1Qb3N0UHJv",
-            "Y2Vzc2luZ1N1YlRhc2tPcHRpb25zSAuIAQFCKQonX3MydF9sbG1fcG9zdF9w",
-            "cm9jZXNzaW5nX29wZW5haV9vcHRpb25zQigKJl9zMnRfbGxtX3Bvc3RfcHJv",
-            "Y2Vzc2luZ19zeXN0ZW1fcHJvbXB0QigKJl9zMnRfbGxtX3Bvc3RfcHJvY2Vz",
-            "c2luZ19lbmRpbmdfcHJvbXB0QikKJ19zMnRfbGxtX3Bvc3RfcHJvY2Vzc2lu",
-            "Z19jYXNpbmdfb3B0aW9uc0IuCixfczJ0X2xsbV9wb3N0X3Byb2Nlc3Npbmdf",
-            "cHVuY3R1YXRpb25fb3B0aW9uc0I2CjRfczJ0X2xsbV9wb3N0X3Byb2Nlc3Np",
-            "bmdfc3BlbGxpbmdfY29ycmVjdGlvbl9vcHRpb25zQjYKNF9zMnRfbGxtX3Bv",
-            "c3RfcHJvY2Vzc2luZ19zZW1hbnRpY19jb3JyZWN0aW9uX29wdGlvbnNCLgos",
-            "X3MydF9sbG1fcG9zdF9wcm9jZXNzaW5nX3RyYW5zbGF0aW9uX29wdGlvbnNC",
-            "OAo2X3MydF9sbG1fcG9zdF9wcm9jZXNzaW5nX2ludmVyc2Vfbm9ybWFsaXph",
-            "dGlvbl9vcHRpb25zQjAKLl9zMnRfbGxtX3Bvc3RfcHJvY2Vzc2luZ19ub3Jt",
-            "YWxpemF0aW9uX29wdGlvbnNCMAouX3MydF9sbG1fcG9zdF9wcm9jZXNzaW5n",
-            "X3N1bW1hcml6YXRpb25fb3B0aW9uc0IuCixfczJ0X2xsbV9wb3N0X3Byb2Nl",
-            "c3NpbmdfdXNlcl9wcm9tcHRfb3B0aW9ucyKMAQomUzJ0TGxtUG9zdFByb2Nl",
-            "c3NpbmdUcmFuc2xhdGlvbk9wdGlvbnMSEwoGYWN0aXZlGAEgASgISACIAQES",
-            "FQoIbGFuZ3VhZ2UYAiABKAlIAYgBARITCgZwcm9tcHQYAyABKAlIAogBAUIJ",
-            "CgdfYWN0aXZlQgsKCV9sYW5ndWFnZUIJCgdfcHJvbXB0IocFCi9TMnRMbG1Q",
-            "b3N0UHJvY2Vzc2luZ0ludmVyc2VOb3JtYWxpemF0aW9uT3B0aW9ucxITCgZh",
-            "Y3RpdmUYASABKAhIAIgBARJCCgVlbWFpbBgCIAEoCzIuLm9uZGV3by5zMnQu",
-            "UzJ0TGxtUG9zdFByb2Nlc3NpbmdTdWJUYXNrT3B0aW9uc0gBiAEBEkkKDHBo",
-            "b25lX251bWJlchgDIAEoCzIuLm9uZGV3by5zMnQuUzJ0TGxtUG9zdFByb2Nl",
-            "c3NpbmdTdWJUYXNrT3B0aW9uc0gCiAEBEkoKDWRhdGVfYW5kX3RpbWUYBCAB",
-            "KAsyLi5vbmRld28uczJ0LlMydExsbVBvc3RQcm9jZXNzaW5nU3ViVGFza09w",
-            "dGlvbnNIA4gBARJPChJjcmVkaXRfY2FyZF9udW1iZXIYBSABKAsyLi5vbmRl",
-            "d28uczJ0LlMydExsbVBvc3RQcm9jZXNzaW5nU3ViVGFza09wdGlvbnNIBIgB",
-            "ARJTChZzb2NpYWxfc2VjdXJpdHlfbnVtYmVyGAYgASgLMi4ub25kZXdvLnMy",
-            "dC5TMnRMbG1Qb3N0UHJvY2Vzc2luZ1N1YlRhc2tPcHRpb25zSAWIAQESRgoJ",
-            "dGltZV96b25lGAcgASgLMi4ub25kZXdvLnMydC5TMnRMbG1Qb3N0UHJvY2Vz",
-            "c2luZ1N1YlRhc2tPcHRpb25zSAaIAQFCCQoHX2FjdGl2ZUIICgZfZW1haWxC",
-            "DwoNX3Bob25lX251bWJlckIQCg5fZGF0ZV9hbmRfdGltZUIVChNfY3JlZGl0",
-            "X2NhcmRfbnVtYmVyQhkKF19zb2NpYWxfc2VjdXJpdHlfbnVtYmVyQgwKCl90",
-            "aW1lX3pvbmUigAUKKFMydExsbVBvc3RQcm9jZXNzaW5nTm9ybWFsaXphdGlv",
-            "bk9wdGlvbnMSEwoGYWN0aXZlGAEgASgISACIAQESQgoFZW1haWwYAiABKAsy",
+            "ZXR1cm5fZW5kX29mX3NwZWVjaF9jYW5kaWRhdGUYCSABKAgSHQoVcmV0dXJu",
+            "X3R1cm5fZGVjaXNpb25zGAogASgIIt8CChlVdHRlcmFuY2VEZXRlY3Rpb25P",
+            "cHRpb25zEh4KFHRyYW5zY3JpYmVfbm90X2ZpbmFsGAEgASgISAASGgoSbmV4",
+            "dF9jaHVua190aW1lb3V0GAIgASgCEjoKDnR1cm5fZGV0ZWN0aW9uGAMgASgL",
+            "MiAub25kZXdvLnMydC5UdXJuRGV0ZWN0aW9uT3B0aW9uc0gBEiEKFG1pbl9h",
+            "dWRpb19jaHVua19zaXplGAQgASgDSAKIAQESMAojdHJhbnNjcmliZV9ub3Rf",
+            "ZmluYWxfcGVyaW9kX3NlY29uZHMYBSABKAJIA4gBAUIcChpvbmVvZl90cmFu",
+            "c2NyaWJlX25vdF9maW5hbEIWChRvbmVvZl90dXJuX2RldGVjdGlvbkIXChVf",
+            "bWluX2F1ZGlvX2NodW5rX3NpemVCJgokX3RyYW5zY3JpYmVfbm90X2ZpbmFs",
+            "X3BlcmlvZF9zZWNvbmRzIpABChVQb3N0UHJvY2Vzc2luZ09wdGlvbnMSGwoT",
+            "c3BlbGxpbmdfY29ycmVjdGlvbhgBIAEoCBIRCglub3JtYWxpemUYAiABKAgS",
+            "KgoGY29uZmlnGAMgASgLMhoub25kZXdvLnMydC5Qb3N0UHJvY2Vzc2luZxIb",
+            "ChNsbG1fcG9zdF9wcm9jZXNzaW5nGAQgASgIIqMBCg1UcmFuc2NyaXB0aW9u",
+            "EhUKDXRyYW5zY3JpcHRpb24YASABKAkSGAoQY29uZmlkZW5jZV9zY29yZRgC",
+            "IAEoAhIlCgV3b3JkcxgDIAMoCzIWLm9uZGV3by5zMnQuV29yZERldGFpbBI6",
+            "CgxhbHRlcm5hdGl2ZXMYBCADKAsyJC5vbmRld28uczJ0LlRyYW5zY3JpcHRp",
+            "b25BbHRlcm5hdGl2ZSJpChhUcmFuc2NyaXB0aW9uQWx0ZXJuYXRpdmUSEgoK",
+            "dHJhbnNjcmlwdBgBIAEoCRISCgpjb25maWRlbmNlGAIgASgCEiUKBXdvcmRz",
+            "GAMgAygLMhYub25kZXdvLnMydC5Xb3JkRGV0YWlsIowBCgpXb3JkRGV0YWls",
+            "EhIKCnN0YXJ0X3RpbWUYASABKAISEAoIZW5kX3RpbWUYAiABKAISDAoEd29y",
+            "ZBgDIAEoCRISCgpjb25maWRlbmNlGAQgASgCEjYKEXdvcmRfYWx0ZXJuYXRp",
+            "dmVzGAUgAygLMhsub25kZXdvLnMydC5Xb3JkQWx0ZXJuYXRpdmUiMwoPV29y",
+            "ZEFsdGVybmF0aXZlEgwKBHdvcmQYASABKAkSEgoKY29uZmlkZW5jZRgCIAEo",
+            "AiKOAQoXVHJhbnNjcmliZVN0cmVhbVJlcXVlc3QSEwoLYXVkaW9fY2h1bmsY",
+            "ASABKAwSFQoNZW5kX29mX3N0cmVhbRgCIAEoCBIzCgZjb25maWcYAyABKAsy",
+            "Iy5vbmRld28uczJ0LlRyYW5zY3JpYmVSZXF1ZXN0Q29uZmlnEhIKCm11dGVf",
+            "YXVkaW8YBCABKAgi1QIKGFRyYW5zY3JpYmVTdHJlYW1SZXNwb25zZRIxCg50",
+            "cmFuc2NyaXB0aW9ucxgBIAMoCzIZLm9uZGV3by5zMnQuVHJhbnNjcmlwdGlv",
+            "bhIMCgR0aW1lGAIgASgCEg0KBWZpbmFsGAMgASgIEhQKDHJldHVybl9hdWRp",
+            "bxgEIAEoCBINCgVhdWRpbxgFIAEoDBIXCg91dHRlcmFuY2Vfc3RhcnQYBiAB",
+            "KAgSEgoKYXVkaW9fdXVpZBgHIAEoCRIfChdlbmRfb2Zfc3BlZWNoX2NhbmRp",
+            "ZGF0ZRgJIAEoCBIvCg10dXJuX2RlY2lzaW9uGAogASgLMhgub25kZXdvLnMy",
+            "dC5UdXJuRGVjaXNpb24SNQoGY29uZmlnGAggASgLMiMub25kZXdvLnMydC5U",
+            "cmFuc2NyaWJlUmVxdWVzdENvbmZpZ0gAQg4KDG9uZW9mX2NvbmZpZyLcBgoM",
+            "VHVybkRlY2lzaW9uEjEKB291dGNvbWUYASABKA4yIC5vbmRld28uczJ0LlR1",
+            "cm5EZWNpc2lvbi5PdXRjb21lEjwKDXR1cm5fZGV0ZWN0b3IYAiABKA4yJS5v",
+            "bmRld28uczJ0LlR1cm5EZWNpc2lvbi5UdXJuRGV0ZWN0b3ISJAoXZW5kX29m",
+            "X3R1cm5fcHJvYmFiaWxpdHkYAyABKAJIAIgBARIuCiFlbmRfb2ZfdHVybl9w",
+            "cm9iYWJpbGl0eV90aHJlc2hvbGQYBCABKAJIAYgBARIXCg9zaWxlbmNlX3Nl",
+            "Y29uZHMYBSABKAIizgIKB091dGNvbWUSFwoTT1VUQ09NRV9VTlNQRUNJRklF",
+            "RBAAEhgKFE9VVENPTUVfTk9UX0ZJTklTSEVEEAESFgoST1VUQ09NRV9OT19W",
+            "RVJESUNUEAISGwoXT1VUQ09NRV9ESUNUQVRJT05fR1VBUkQQAxIaChZPVVRD",
+            "T01FX0hPTERfVU5DRVJUQUlOEAQSGgoWT1VUQ09NRV9IT0xEX01JTl9ERUxB",
+            "WRAFEhQKEE9VVENPTUVfRklOSVNIRUQQBhIYChRPVVRDT01FX0hPTERfRUxB",
+            "UFNFRBAHEhkKFU9VVENPTUVfU0lMRU5DRV9MSU1JVBAIEhkKFU9VVENPTUVf",
+            "RU5EX09GX1NQRUVDSBAJEiIKHk9VVENPTUVfTUFYX1VUVEVSQU5DRV9EVVJB",
+            "VElPThAKEhkKFU9VVENPTUVfRU5EX09GX1NUUkVBTRALItgBCgxUdXJuRGV0",
+            "ZWN0b3ISHQoZVFVSTl9ERVRFQ1RPUl9VTlNQRUNJRklFRBAAEhoKFlRVUk5f",
+            "REVURUNUT1JfQ0hBVF9MTE0QARImCiJUVVJOX0RFVEVDVE9SX0VORF9PRl9V",
+            "VFRFUkFOQ0VfTExNEAISGwoXVFVSTl9ERVRFQ1RPUl9PTkRFV09fREUQAxIi",
+            "Ch5UVVJOX0RFVEVDVE9SX09OREVXT19ERV9GVVNJT04QBBIkCiBUVVJOX0RF",
+            "VEVDVE9SX1BJUEVDQVRfU01BUlRfVFVSThAFQhoKGF9lbmRfb2ZfdHVybl9w",
+            "cm9iYWJpbGl0eUIkCiJfZW5kX29mX3R1cm5fcHJvYmFiaWxpdHlfdGhyZXNo",
+            "b2xkImAKFVRyYW5zY3JpYmVGaWxlUmVxdWVzdBISCgphdWRpb19maWxlGAEg",
+            "ASgMEjMKBmNvbmZpZxgCIAEoCzIjLm9uZGV3by5zMnQuVHJhbnNjcmliZVJl",
+            "cXVlc3RDb25maWcibQoWVHJhbnNjcmliZUZpbGVSZXNwb25zZRIxCg50cmFu",
+            "c2NyaXB0aW9ucxgBIAMoCzIZLm9uZGV3by5zMnQuVHJhbnNjcmlwdGlvbhIM",
+            "CgR0aW1lGAIgASgCEhIKCmF1ZGlvX3V1aWQYAyABKAkiGwoNUzJ0UGlwZWxp",
+            "bmVJZBIKCgJpZBgBIAEoCSJvChdMaXN0UzJ0UGlwZWxpbmVzUmVxdWVzdBIR",
+            "CglsYW5ndWFnZXMYASADKAkSFwoPcGlwZWxpbmVfb3duZXJzGAIgAygJEg8K",
+            "B2RvbWFpbnMYAyADKAkSFwoPcmVnaXN0ZXJlZF9vbmx5GAQgASgIIlMKGExp",
+            "c3RTMnRQaXBlbGluZXNSZXNwb25zZRI3ChBwaXBlbGluZV9jb25maWdzGAEg",
+            "AygLMh0ub25kZXdvLnMydC5TcGVlY2gyVGV4dENvbmZpZyJDChdMaXN0UzJ0",
+            "TGFuZ3VhZ2VzUmVxdWVzdBIPCgdkb21haW5zGAEgAygJEhcKD3BpcGVsaW5l",
+            "X293bmVycxgCIAMoCSItChhMaXN0UzJ0TGFuZ3VhZ2VzUmVzcG9uc2USEQoJ",
+            "bGFuZ3VhZ2VzGAEgAygJIkMKFUxpc3RTMnREb21haW5zUmVxdWVzdBIRCgls",
+            "YW5ndWFnZXMYASADKAkSFwoPcGlwZWxpbmVfb3duZXJzGAIgAygJIikKFkxp",
+            "c3RTMnREb21haW5zUmVzcG9uc2USDwoHZG9tYWlucxgBIAMoCSIsChlTMnRH",
+            "ZXRTZXJ2aWNlSW5mb1Jlc3BvbnNlEg8KB3ZlcnNpb24YASABKAki5QIKEVNw",
+            "ZWVjaDJUZXh0Q29uZmlnEgoKAmlkGAEgASgJEi8KC2Rlc2NyaXB0aW9uGAIg",
+            "ASgLMhoub25kZXdvLnMydC5TMnREZXNjcmlwdGlvbhIOCgZhY3RpdmUYAyAB",
+            "KAgSKwoJaW5mZXJlbmNlGAQgASgLMhgub25kZXdvLnMydC5TMnRJbmZlcmVu",
+            "Y2USNQoQc3RyZWFtaW5nX3NlcnZlchgFIAEoCzIbLm9uZGV3by5zMnQuU3Ry",
+            "ZWFtaW5nU2VydmVyEkQKGHZvaWNlX2FjdGl2aXR5X2RldGVjdGlvbhgGIAEo",
+            "CzIiLm9uZGV3by5zMnQuVm9pY2VBY3Rpdml0eURldGVjdGlvbhIzCg9wb3N0",
+            "X3Byb2Nlc3NpbmcYByABKAsyGi5vbmRld28uczJ0LlBvc3RQcm9jZXNzaW5n",
+            "EiQKB2xvZ2dpbmcYCCABKAsyEy5vbmRld28uczJ0LkxvZ2dpbmciXAoOUzJ0",
+            "RGVzY3JpcHRpb24SEAoIbGFuZ3VhZ2UYASABKAkSFgoOcGlwZWxpbmVfb3du",
+            "ZXIYAiABKAkSDgoGZG9tYWluGAMgASgJEhAKCGNvbW1lbnRzGAQgASgJIrEB",
+            "CgxTMnRJbmZlcmVuY2USMwoPYWNvdXN0aWNfbW9kZWxzGAEgASgLMhoub25k",
+            "ZXdvLnMydC5BY291c3RpY01vZGVscxIzCg9sYW5ndWFnZV9tb2RlbHMYAiAB",
+            "KAsyGi5vbmRld28uczJ0Lkxhbmd1YWdlTW9kZWxzEjcKEWluZmVyZW5jZV9i",
+            "YWNrZW5kGAMgASgOMhwub25kZXdvLnMydC5JbmZlcmVuY2VCYWNrZW5kIpYE",
+            "Cg5BY291c3RpY01vZGVscxIMCgR0eXBlGAEgASgJEiQKB3dhdjJ2ZWMYAiAB",
+            "KAsyEy5vbmRld28uczJ0LldhdjJWZWMSMQoOd2F2MnZlY190cml0b24YAyAB",
+            "KAsyGS5vbmRld28uczJ0LldhdjJWZWNUcml0b24SJAoHd2hpc3BlchgEIAEo",
+            "CzITLm9uZGV3by5zMnQuV2hpc3BlchIxCg53aGlzcGVyX3RyaXRvbhgFIAEo",
+            "CzIZLm9uZGV3by5zMnQuV2hpc3BlclRyaXRvbhJDChhzMnRfY2xvdWRfc2Vy",
+            "dmljZV9hbWF6b24YBiABKAsyIS5vbmRld28uczJ0LlMydENsb3VkU2Vydmlj",
+            "ZUFtYXpvbhJHChpzMnRfY2xvdWRfc2VydmljZV9kZWVwZ3JhbRgHIAEoCzIj",
+            "Lm9uZGV3by5zMnQuUzJ0Q2xvdWRTZXJ2aWNlRGVlcGdyYW0SQwoYczJ0X2Ns",
+            "b3VkX3NlcnZpY2VfZ29vZ2xlGAggASgLMiEub25kZXdvLnMydC5TMnRDbG91",
+            "ZFNlcnZpY2VHb29nbGUSSQobczJ0X2Nsb3VkX3NlcnZpY2VfbWljcm9zb2Z0",
+            "GAkgASgLMiQub25kZXdvLnMydC5TMnRDbG91ZFNlcnZpY2VNaWNyb3NvZnQS",
+            "JgoIcGFyYWtlZXQYCiABKAsyFC5vbmRld28uczJ0LlBhcmFrZWV0Is0BChVT",
+            "MnRDbG91ZFNlcnZpY2VBbWF6b24SEAoIbGFuZ3VhZ2UYASABKAkSGwoTc3Ry",
+            "ZWFtaW5nX2F2YWlsYWJsZRgCIAEoCBIsCiRlbmFibGVfcGFydGlhbF9yZXN1",
+            "bHRzX3N0YWJpbGl6YXRpb24YAyABKAgSIQoZcGFydGlhbF9yZXN1bHRzX3N0",
+            "YWJpbGl0eRgEIAEoCRIbChNsYW5ndWFnZV9tb2RlbF9uYW1lGAUgASgJEhcK",
+            "D3ZvY2FidWxhcnlfbmFtZRgGIAEoCSKjAQoXUzJ0Q2xvdWRTZXJ2aWNlRGVl",
+            "cGdyYW0SEgoKbW9kZWxfbmFtZRgBIAEoCRIQCghsYW5ndWFnZRgCIAEoCRIR",
+            "CglwdW5jdHVhdGUYAyABKAgSFAoMc21hcnRfZm9ybWF0GAQgASgIEhAKCG51",
+            "bWVyYWxzGAUgASgIEhQKDG1lYXN1cmVtZW50cxgGIAEoCBIRCglkaWN0YXRp",
+            "b24YByABKAgi4QEKFVMydENsb3VkU2VydmljZUdvb2dsZRISCgptb2RlbF9u",
+            "YW1lGAEgASgJEhAKCGxhbmd1YWdlGAIgASgJEiQKHGVuYWJsZV9hdXRvbWF0",
+            "aWNfcHVuY3R1YXRpb24YAyABKAgSIAoYZW5hYmxlX3dvcmRfdGltZV9vZmZz",
+            "ZXRzGAQgASgIEh4KFmVuYWJsZV93b3JkX2NvbmZpZGVuY2UYBSABKAgSIAoY",
+            "dHJhbnNjcmlwdF9ub3JtYWxpemF0aW9uGAYgASgIEhgKEG1heF9hbHRlcm5h",
+            "dGl2ZXMYByABKAUidAoYUzJ0Q2xvdWRTZXJ2aWNlTWljcm9zb2Z0EhAKCGxh",
+            "bmd1YWdlGAEgASgJEiIKGnVzZV9mYXN0X3RyYW5zY3JpcHRpb25fYXBpGAIg",
+            "ASgIEiIKGnVzZV9kZXRhaWxlZF9vdXRwdXRfZm9ybWF0GAMgASgIIk4KB1do",
+            "aXNwZXISEgoKbW9kZWxfcGF0aBgBIAEoCRIPCgd1c2VfZ3B1GAIgASgIEhAK",
+            "CGxhbmd1YWdlGAMgASgJEgwKBHRhc2sYBCABKAki1gEKDVdoaXNwZXJUcml0",
+            "b24SFgoOcHJvY2Vzc29yX3BhdGgYASABKAkSGQoRdHJpdG9uX21vZGVsX25h",
+            "bWUYAiABKAkSHAoUdHJpdG9uX21vZGVsX3ZlcnNpb24YAyABKAkSHAoUY2hl",
+            "Y2tfc3RhdHVzX3RpbWVvdXQYBCABKAMSEAoIbGFuZ3VhZ2UYBSABKAkSDAoE",
+            "dGFzaxgGIAEoCRIaChJ0cml0b25fc2VydmVyX2hvc3QYByABKAkSGgoSdHJp",
+            "dG9uX3NlcnZlcl9wb3J0GAggASgDIi4KB1dhdjJWZWMSEgoKbW9kZWxfcGF0",
+            "aBgBIAEoCRIPCgd1c2VfZ3B1GAIgASgIIrYBCg1XYXYyVmVjVHJpdG9uEhYK",
+            "DnByb2Nlc3Nvcl9wYXRoGAEgASgJEhkKEXRyaXRvbl9tb2RlbF9uYW1lGAIg",
+            "ASgJEhwKFHRyaXRvbl9tb2RlbF92ZXJzaW9uGAMgASgJEhwKFGNoZWNrX3N0",
+            "YXR1c190aW1lb3V0GAQgASgDEhoKEnRyaXRvbl9zZXJ2ZXJfaG9zdBgFIAEo",
+            "CRIaChJ0cml0b25fc2VydmVyX3BvcnQYBiABKAMimQEKCFBhcmFrZWV0EhkK",
+            "EXRyaXRvbl9tb2RlbF9uYW1lGAEgASgJEhwKFHRyaXRvbl9tb2RlbF92ZXJz",
+            "aW9uGAIgASgJEhwKFGNoZWNrX3N0YXR1c190aW1lb3V0GAMgASgDEhoKEnRy",
+            "aXRvbl9zZXJ2ZXJfaG9zdBgEIAEoCRIaChJ0cml0b25fc2VydmVyX3BvcnQY",
+            "BSABKAMiJQoHUHRGaWxlcxIMCgRwYXRoGAEgASgJEgwKBHN0ZXAYAiABKAki",
+            "GAoIQ2twdEZpbGUSDAoEcGF0aBgBIAEoCSKIAQoOTGFuZ3VhZ2VNb2RlbHMS",
+            "DAoEcGF0aBgBIAEoCRIRCgliZWFtX3NpemUYAiABKAMSEgoKZGVmYXVsdF9s",
+            "bRgDIAEoCRIgChhiZWFtX3NlYXJjaF9zY29yZXJfYWxwaGEYBCABKAISHwoX",
+            "YmVhbV9zZWFyY2hfc2NvcmVyX2JldGEYBSABKAIikQEKD1N0cmVhbWluZ1Nl",
+            "cnZlchIMCgRob3N0GAEgASgJEgwKBHBvcnQYAiABKAMSFAoMb3V0cHV0X3N0",
+            "eWxlGAMgASgJEkwKHHN0cmVhbWluZ19zcGVlY2hfcmVjb2duaXRpb24YBCAB",
+            "KAsyJi5vbmRld28uczJ0LlN0cmVhbWluZ1NwZWVjaFJlY29nbml0aW9uItYC",
+            "ChpTdHJlYW1pbmdTcGVlY2hSZWNvZ25pdGlvbhIhChR0cmFuc2NyaWJlX25v",
+            "dF9maW5hbBgBIAEoCEgAiAEBEhcKD2RlY29kaW5nX21ldGhvZBgCIAEoCRIV",
+            "Cg1zYW1wbGluZ19yYXRlGAMgASgDEhwKFG1pbl9hdWRpb19jaHVua19zaXpl",
+            "GAQgASgDEhoKEm5leHRfY2h1bmtfdGltZW91dBgFIAEoAhI4Cg50dXJuX2Rl",
+            "dGVjdGlvbhgGIAEoCzIgLm9uZGV3by5zMnQuVHVybkRldGVjdGlvbk9wdGlv",
+            "bnMSMAojdHJhbnNjcmliZV9ub3RfZmluYWxfcGVyaW9kX3NlY29uZHMYByAB",
+            "KAJIAYgBAUIXChVfdHJhbnNjcmliZV9ub3RfZmluYWxCJgokX3RyYW5zY3Jp",
+            "YmVfbm90X2ZpbmFsX3BlcmlvZF9zZWNvbmRzIt0IChRUdXJuRGV0ZWN0aW9u",
+            "T3B0aW9ucxITCgZhY3RpdmUYASABKAhIAYgBARImChlmdWxsX3V0dGVyYW5j",
+            "ZV9kZXBsb3ltZW50GAIgASgISAKIAQESLQocdHVybl9kZXRlY3Rpb25fc3lz",
+            "dGVtX3Byb21wdBgDIAEoCUICGAFIA4gBARIrChp0dXJuX2RldGVjdGlvbl91",
+            "c2VyX3Byb21wdBgEIAEoCUICGAFIBIgBARJQCiF0dXJuX2RldGVjdGlvbl9s",
+            "bG1fb3BlbmFpX29wdGlvbnMYBSABKAsyHC5vbmRld28uczJ0Lk9wZW5haUxs",
+            "bU9wdGlvbnNCAhgBSAWIAQESKwoeaW5jb21wbGV0ZV9tYXhfc2lsZW5jZV9z",
+            "ZWNvbmRzGAYgASgCSAaIAQESXgojdHVybl9kZXRlY3Rpb25fY29udmVyc2F0",
+            "aW9uX2NvbnRleHQYByABKAsyLC5vbmRld28uczJ0LlR1cm5EZXRlY3Rpb25D",
+            "b252ZXJzYXRpb25Db250ZXh0SAeIAQESUgofdHVybl9kZXRlY3Rpb25fY2hh",
+            "dF9sbG1fb3B0aW9ucxgIIAEoCzInLm9uZGV3by5zMnQuVHVybkRldGVjdGlv",
+            "bkNoYXRMbG1PcHRpb25zSAASaAordHVybl9kZXRlY3Rpb25fZW5kX29mX3V0",
+            "dGVyYW5jZV9sbG1fb3B0aW9ucxgJIAEoCzIxLm9uZGV3by5zMnQuVHVybkRl",
+            "dGVjdGlvbkVuZE9mVXR0ZXJhbmNlTGxtT3B0aW9uc0gAElQKIHR1cm5fZGV0",
+            "ZWN0aW9uX29uZGV3b19kZV9vcHRpb25zGAogASgLMigub25kZXdvLnMydC5U",
+            "dXJuRGV0ZWN0aW9uT25kZXdvRGVPcHRpb25zSAASYQondHVybl9kZXRlY3Rp",
+            "b25fb25kZXdvX2RlX2Z1c2lvbl9vcHRpb25zGAsgASgLMi4ub25kZXdvLnMy",
+            "dC5UdXJuRGV0ZWN0aW9uT25kZXdvRGVGdXNpb25PcHRpb25zSAASZQopdHVy",
+            "bl9kZXRlY3Rpb25fcGlwZWNhdF9zbWFydF90dXJuX29wdGlvbnMYDCABKAsy",
+            "MC5vbmRld28uczJ0LlR1cm5EZXRlY3Rpb25QaXBlY2F0U21hcnRUdXJuT3B0",
+            "aW9uc0gAQhUKE29uZW9mX3R1cm5fZGV0ZWN0b3JCCQoHX2FjdGl2ZUIcChpf",
+            "ZnVsbF91dHRlcmFuY2VfZGVwbG95bWVudEIfCh1fdHVybl9kZXRlY3Rpb25f",
+            "c3lzdGVtX3Byb21wdEIdChtfdHVybl9kZXRlY3Rpb25fdXNlcl9wcm9tcHRC",
+            "JAoiX3R1cm5fZGV0ZWN0aW9uX2xsbV9vcGVuYWlfb3B0aW9uc0IhCh9faW5j",
+            "b21wbGV0ZV9tYXhfc2lsZW5jZV9zZWNvbmRzQiYKJF90dXJuX2RldGVjdGlv",
+            "bl9jb252ZXJzYXRpb25fY29udGV4dCLLAQobVHVybkRldGVjdGlvbkNoYXRM",
+            "bG1PcHRpb25zEj0KEm9wZW5haV9sbG1fb3B0aW9ucxgBIAEoCzIcLm9uZGV3",
+            "by5zMnQuT3BlbmFpTGxtT3B0aW9uc0gAiAEBEhoKDXN5c3RlbV9wcm9tcHQY",
+            "AiABKAlIAYgBARIYCgt1c2VyX3Byb21wdBgDIAEoCUgCiAEBQhUKE19vcGVu",
+            "YWlfbGxtX29wdGlvbnNCEAoOX3N5c3RlbV9wcm9tcHRCDgoMX3VzZXJfcHJv",
+            "bXB0Iq0DCiVUdXJuRGV0ZWN0aW9uRW5kT2ZVdHRlcmFuY2VMbG1PcHRpb25z",
+            "Ej0KEm9wZW5haV9sbG1fb3B0aW9ucxgBIAEoCzIcLm9uZGV3by5zMnQuT3Bl",
+            "bmFpTGxtT3B0aW9uc0gAiAEBEi4KIWVuZF9vZl90dXJuX3Byb2JhYmlsaXR5",
+            "X3RocmVzaG9sZBgCIAEoAkgBiAEBEkoKGXR1cm5fZGV0ZWN0aW9uX2hvbGRf",
+            "YmFuZHMYAyABKAsyIi5vbmRld28uczJ0LlR1cm5EZXRlY3Rpb25Ib2xkQmFu",
+            "ZHNIAogBARIgChN1bmNlcnRhaW5fbWluX3dvcmRzGAQgASgNSAOIAQESHgoR",
+            "ZXhhY3RfcHJvYmFiaWxpdHkYBSABKAhIBIgBAUIVChNfb3BlbmFpX2xsbV9v",
+            "cHRpb25zQiQKIl9lbmRfb2ZfdHVybl9wcm9iYWJpbGl0eV90aHJlc2hvbGRC",
+            "HAoaX3R1cm5fZGV0ZWN0aW9uX2hvbGRfYmFuZHNCFgoUX3VuY2VydGFpbl9t",
+            "aW5fd29yZHNCFAoSX2V4YWN0X3Byb2JhYmlsaXR5IsoBChxUdXJuRGV0ZWN0",
+            "aW9uT25kZXdvRGVPcHRpb25zEj0KEm9wZW5haV9sbG1fb3B0aW9ucxgBIAEo",
+            "CzIcLm9uZGV3by5zMnQuT3BlbmFpTGxtT3B0aW9uc0gAiAEBEi4KIWVuZF9v",
+            "Zl90dXJuX3Byb2JhYmlsaXR5X3RocmVzaG9sZBgCIAEoAkgBiAEBQhUKE19v",
+            "cGVuYWlfbGxtX29wdGlvbnNCJAoiX2VuZF9vZl90dXJuX3Byb2JhYmlsaXR5",
+            "X3RocmVzaG9sZCLQAQoiVHVybkRldGVjdGlvbk9uZGV3b0RlRnVzaW9uT3B0",
+            "aW9ucxI9ChJvcGVuYWlfbGxtX29wdGlvbnMYASABKAsyHC5vbmRld28uczJ0",
+            "Lk9wZW5haUxsbU9wdGlvbnNIAIgBARIuCiFlbmRfb2ZfdHVybl9wcm9iYWJp",
+            "bGl0eV90aHJlc2hvbGQYAiABKAJIAYgBAUIVChNfb3BlbmFpX2xsbV9vcHRp",
+            "b25zQiQKIl9lbmRfb2ZfdHVybl9wcm9iYWJpbGl0eV90aHJlc2hvbGQi/AIK",
+            "JFR1cm5EZXRlY3Rpb25QaXBlY2F0U21hcnRUdXJuT3B0aW9ucxIXCgptb2Rl",
+            "bF9uYW1lGAEgASgJSACIAQESHwoSdHJpdG9uX3NlcnZlcl9ob3N0GAIgASgJ",
+            "SAGIAQESHwoSdHJpdG9uX3NlcnZlcl9wb3J0GAMgASgDSAKIAQESHgoRbWF4",
+            "X2F1ZGlvX3NlY29uZHMYBCABKAJIA4gBARIcCg90aW1lb3V0X3NlY29uZHMY",
+            "BSABKAJIBIgBARIuCiFlbmRfb2ZfdHVybl9wcm9iYWJpbGl0eV90aHJlc2hv",
+            "bGQYBiABKAJIBYgBAUINCgtfbW9kZWxfbmFtZUIVChNfdHJpdG9uX3NlcnZl",
+            "cl9ob3N0QhUKE190cml0b25fc2VydmVyX3BvcnRCFAoSX21heF9hdWRpb19z",
+            "ZWNvbmRzQhIKEF90aW1lb3V0X3NlY29uZHNCJAoiX2VuZF9vZl90dXJuX3By",
+            "b2JhYmlsaXR5X3RocmVzaG9sZCJuCiBUdXJuRGV0ZWN0aW9uQ29udmVyc2F0",
+            "aW9uQ29udGV4dBJKChx0dXJuX2RldGVjdGlvbl9jb250ZXh0X3R1cm5zGAEg",
+            "AygLMiQub25kZXdvLnMydC5UdXJuRGV0ZWN0aW9uQ29udGV4dFR1cm4iogEK",
+            "GFR1cm5EZXRlY3Rpb25Db250ZXh0VHVybhI3CgRyb2xlGAEgASgOMikub25k",
+            "ZXdvLnMydC5UdXJuRGV0ZWN0aW9uQ29udGV4dFR1cm4uUm9sZRIMCgR0ZXh0",
+            "GAIgASgJIj8KBFJvbGUSFAoQUk9MRV9VTlNQRUNJRklFRBAAEg0KCVJPTEVf",
+            "VVNFUhABEhIKDlJPTEVfQVNTSVNUQU5UEAIiXgoWVHVybkRldGVjdGlvbkhv",
+            "bGRCYW5kcxJEChl0dXJuX2RldGVjdGlvbl9ob2xkX2JhbmRzGAEgAygLMiEu",
+            "b25kZXdvLnMydC5UdXJuRGV0ZWN0aW9uSG9sZEJhbmQiTwoVVHVybkRldGVj",
+            "dGlvbkhvbGRCYW5kEhkKEXVwcGVyX3Byb2JhYmlsaXR5GAEgASgCEhsKE21h",
+            "eF9zaWxlbmNlX3NlY29uZHMYAiABKAIi3g0KEE9wZW5haUxsbU9wdGlvbnMS",
+            "FAoHYXBpX2tleRgBIAEoCUgAiAEBEhkKDG9yZ2FuaXphdGlvbhgCIAEoCUgB",
+            "iAEBEhQKB3Byb2plY3QYAyABKAlIAogBARIbCg53ZWJob29rX3NlY3JldBgE",
+            "IAEoCUgDiAEBEhUKCGJhc2VfdXJsGAUgASgJSASIAQESHwoSd2Vic29ja2V0",
+            "X2Jhc2VfdXJsGAYgASgJSAWIAQESFAoHdGltZW91dBgHIAEoAkgGiAEBEhgK",
+            "C21heF9yZXRyaWVzGAggASgFSAeIAQESSQoPZGVmYXVsdF9oZWFkZXJzGAkg",
+            "AygLMjAub25kZXdvLnMydC5PcGVuYWlMbG1PcHRpb25zLkRlZmF1bHRIZWFk",
+            "ZXJzRW50cnkSMwoNZGVmYXVsdF9xdWVyeRgKIAEoCzIXLmdvb2dsZS5wcm90",
+            "b2J1Zi5TdHJ1Y3RICIgBARInChpzdHJpY3RfcmVzcG9uc2VfdmFsaWRhdGlv",
+            "bhgLIAEoCEgJiAEBEg0KBW1vZGVsGAwgASgJEh4KEWZyZXF1ZW5jeV9wZW5h",
+            "bHR5GA0gASgCSAqIAQESPwoKbG9naXRfYmlhcxgOIAMoCzIrLm9uZGV3by5z",
+            "MnQuT3BlbmFpTGxtT3B0aW9ucy5Mb2dpdEJpYXNFbnRyeRIVCghsb2dwcm9i",
+            "cxgPIAEoCEgLiAEBEiIKFW1heF9jb21wbGV0aW9uX3Rva2VucxgQIAEoBUgM",
+            "iAEBEhcKCm1heF90b2tlbnMYESABKAVIDYgBARIuCghtZXRhZGF0YRgSIAEo",
+            "CzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3RIDogBARIOCgFuGBMgASgFSA+I",
+            "AQESHQoQcHJlc2VuY2VfcGVuYWx0eRgUIAEoAkgQiAEBEh0KEHByb21wdF9j",
+            "YWNoZV9rZXkYFSABKAlIEYgBARI6ChByZWFzb25pbmdfZWZmb3J0GBYgASgO",
+            "Mhsub25kZXdvLnMydC5SZWFzb25pbmdFZmZvcnRIEogBARIRCgRzZWVkGBcg",
+            "ASgDSBOIAQESMgoMc2VydmljZV90aWVyGBggASgOMhcub25kZXdvLnMydC5T",
+            "ZXJ2aWNlVGllckgUiAEBEgwKBHN0b3AYGSADKAkSEgoFc3RvcmUYGiABKAhI",
+            "FYgBARIYCgt0ZW1wZXJhdHVyZRgbIAEoAkgWiAEBEhkKDHRvcF9sb2dwcm9i",
+            "cxgcIAEoBUgXiAEBEhIKBXRvcF9wGB0gASgCSBiIAQESEQoEdXNlchgeIAEo",
+            "CUgZiAEBEi0KCXZlcmJvc2l0eRgfIAEoDjIVLm9uZGV3by5zMnQuVmVyYm9z",
+            "aXR5SBqIAQESMwoNZXh0cmFfaGVhZGVycxggIAEoCzIXLmdvb2dsZS5wcm90",
+            "b2J1Zi5TdHJ1Y3RIG4gBARIxCgtleHRyYV9xdWVyeRghIAEoCzIXLmdvb2ds",
+            "ZS5wcm90b2J1Zi5TdHJ1Y3RIHIgBARIwCgpleHRyYV9ib2R5GCIgASgLMhcu",
+            "Z29vZ2xlLnByb3RvYnVmLlN0cnVjdEgdiAEBGjUKE0RlZmF1bHRIZWFkZXJz",
+            "RW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ARowCg5Mb2dp",
+            "dEJpYXNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAU6AjgBQgoK",
+            "CF9hcGlfa2V5Qg8KDV9vcmdhbml6YXRpb25CCgoIX3Byb2plY3RCEQoPX3dl",
+            "Ymhvb2tfc2VjcmV0QgsKCV9iYXNlX3VybEIVChNfd2Vic29ja2V0X2Jhc2Vf",
+            "dXJsQgoKCF90aW1lb3V0Qg4KDF9tYXhfcmV0cmllc0IQCg5fZGVmYXVsdF9x",
+            "dWVyeUIdChtfc3RyaWN0X3Jlc3BvbnNlX3ZhbGlkYXRpb25CFAoSX2ZyZXF1",
+            "ZW5jeV9wZW5hbHR5QgsKCV9sb2dwcm9ic0IYChZfbWF4X2NvbXBsZXRpb25f",
+            "dG9rZW5zQg0KC19tYXhfdG9rZW5zQgsKCV9tZXRhZGF0YUIECgJfbkITChFf",
+            "cHJlc2VuY2VfcGVuYWx0eUITChFfcHJvbXB0X2NhY2hlX2tleUITChFfcmVh",
+            "c29uaW5nX2VmZm9ydEIHCgVfc2VlZEIPCg1fc2VydmljZV90aWVyQggKBl9z",
+            "dG9yZUIOCgxfdGVtcGVyYXR1cmVCDwoNX3RvcF9sb2dwcm9ic0IICgZfdG9w",
+            "X3BCBwoFX3VzZXJCDAoKX3ZlcmJvc2l0eUIQCg5fZXh0cmFfaGVhZGVyc0IO",
+            "CgxfZXh0cmFfcXVlcnlCDQoLX2V4dHJhX2JvZHkikgIKFlZvaWNlQWN0aXZp",
+            "dHlEZXRlY3Rpb24SDgoGYWN0aXZlGAEgASgJEhUKDXNhbXBsaW5nX3JhdGUY",
+            "AiABKAMSJgoIcHlhbm5vdGUYAyABKAsyFC5vbmRld28uczJ0LlB5YW5ub3Rl",
+            "EiIKBnNpbGVybxgEIAEoCzISLm9uZGV3by5zMnQuU2lsZXJvEi8KDXdlc3Bl",
+            "YWtlcl90c2QYBSABKAsyGC5vbmRld28uczJ0Lldlc3BlYWtlclRzZBIpCgp2",
+            "YWRfbWV0aG9kGAYgASgOMhUub25kZXdvLnMydC5WYWRNZXRob2QSKQoKdHNk",
+            "X21ldGhvZBgHIAEoDjIVLm9uZGV3by5zMnQuVHNkTWV0aG9kIqEBCghQeWFu",
+            "bm90ZRISCgptb2RlbF9uYW1lGAEgASgJEhYKDm1pbl9hdWRpb19zaXplGAIg",
+            "ASgDEhgKEG1pbl9kdXJhdGlvbl9vZmYYAyABKAISFwoPbWluX2R1cmF0aW9u",
+            "X29uGAQgASgCEhoKEnRyaXRvbl9zZXJ2ZXJfaG9zdBgFIAEoCRIaChJ0cml0",
+            "b25fc2VydmVyX3BvcnQYBiABKAMiwgIKBlNpbGVybxISCgptb2RlbF9uYW1l",
+            "GAEgASgJEhYKDm1pbl9hdWRpb19zaXplGAIgASgDEhYKCXRocmVzaG9sZBgD",
+            "IAEoAkgAiAEBEiMKFm1pbl9zcGVlY2hfZHVyYXRpb25fbXMYBCABKAJIAYgB",
+            "ARIkChdtaW5fc2lsZW5jZV9kdXJhdGlvbl9tcxgFIAEoAkgCiAEBEhoKDXNw",
+            "ZWVjaF9wYWRfbXMYBiABKAJIA4gBARIaChJ0cml0b25fc2VydmVyX2hvc3QY",
+            "ByABKAkSGgoSdHJpdG9uX3NlcnZlcl9wb3J0GAggASgDQgwKCl90aHJlc2hv",
+            "bGRCGQoXX21pbl9zcGVlY2hfZHVyYXRpb25fbXNCGgoYX21pbl9zaWxlbmNl",
+            "X2R1cmF0aW9uX21zQhAKDl9zcGVlY2hfcGFkX21zIvgBCgxXZXNwZWFrZXJU",
+            "c2QSDgoGYWN0aXZlGAEgASgIEhIKCm1vZGVsX25hbWUYAiABKAkSGgoSdHJp",
+            "dG9uX3NlcnZlcl9ob3N0GAMgASgJEhoKEnRyaXRvbl9zZXJ2ZXJfcG9ydBgE",
+            "IAEoAxIhChRzaW1pbGFyaXR5X3RocmVzaG9sZBgFIAEoAkgAiAEBEh0KEG1p",
+            "bl9hdWRpb19sZW5ndGgYBiABKAJIAYgBARIcChRyZWZlcmVuY2VfbWF4X2xl",
+            "bmd0aBgHIAEoAkIXChVfc2ltaWxhcml0eV90aHJlc2hvbGRCEwoRX21pbl9h",
+            "dWRpb19sZW5ndGgiVwoOUG9zdFByb2Nlc3NpbmcSEAoIcGlwZWxpbmUYASAD",
+            "KAkSMwoPcG9zdF9wcm9jZXNzb3JzGAIgASgLMhoub25kZXdvLnMydC5Qb3N0",
+            "UHJvY2Vzc29ycyKtAQoOUG9zdFByb2Nlc3NvcnMSJwoJc3ltX3NwZWxsGAEg",
+            "ASgLMhQub25kZXdvLnMydC5TeW1TcGVsbBIzCg1ub3JtYWxpemF0aW9uGAIg",
+            "ASgLMhwub25kZXdvLnMydC5TMnROb3JtYWxpemF0aW9uEj0KE2xsbV9wb3N0",
+            "X3Byb2Nlc3NpbmcYAyABKAsyIC5vbmRld28uczJ0LlMydExsbVBvc3RQcm9j",
+            "ZXNzaW5nIloKCFN5bVNwZWxsEhEKCWRpY3RfcGF0aBgBIAEoCRIkChxtYXhf",
+            "ZGljdGlvbmFyeV9lZGl0X2Rpc3RhbmNlGAIgASgDEhUKDXByZWZpeF9sZW5n",
+            "dGgYAyABKAMiNgoQUzJ0Tm9ybWFsaXphdGlvbhIQCghsYW5ndWFnZRgBIAEo",
+            "CRIQCghwaXBlbGluZRgCIAMoCSKJDgoUUzJ0TGxtUG9zdFByb2Nlc3NpbmcS",
+            "UQomczJ0X2xsbV9wb3N0X3Byb2Nlc3Npbmdfb3BlbmFpX29wdGlvbnMYASAB",
+            "KAsyHC5vbmRld28uczJ0Lk9wZW5haUxsbU9wdGlvbnNIAIgBARIyCiVzMnRf",
+            "bGxtX3Bvc3RfcHJvY2Vzc2luZ19zeXN0ZW1fcHJvbXB0GAIgASgJSAGIAQES",
+            "MgolczJ0X2xsbV9wb3N0X3Byb2Nlc3NpbmdfZW5kaW5nX3Byb21wdBgDIAEo",
+            "CUgCiAEBEmMKJnMydF9sbG1fcG9zdF9wcm9jZXNzaW5nX2Nhc2luZ19vcHRp",
+            "b25zGAQgASgLMi4ub25kZXdvLnMydC5TMnRMbG1Qb3N0UHJvY2Vzc2luZ1N1",
+            "YlRhc2tPcHRpb25zSAOIAQESaAorczJ0X2xsbV9wb3N0X3Byb2Nlc3Npbmdf",
+            "cHVuY3R1YXRpb25fb3B0aW9ucxgFIAEoCzIuLm9uZGV3by5zMnQuUzJ0TGxt",
+            "UG9zdFByb2Nlc3NpbmdTdWJUYXNrT3B0aW9uc0gEiAEBEnAKM3MydF9sbG1f",
+            "cG9zdF9wcm9jZXNzaW5nX3NwZWxsaW5nX2NvcnJlY3Rpb25fb3B0aW9ucxgG",
+            "IAEoCzIuLm9uZGV3by5zMnQuUzJ0TGxtUG9zdFByb2Nlc3NpbmdTdWJUYXNr",
+            "T3B0aW9uc0gFiAEBEnAKM3MydF9sbG1fcG9zdF9wcm9jZXNzaW5nX3NlbWFu",
+            "dGljX2NvcnJlY3Rpb25fb3B0aW9ucxgHIAEoCzIuLm9uZGV3by5zMnQuUzJ0",
+            "TGxtUG9zdFByb2Nlc3NpbmdTdWJUYXNrT3B0aW9uc0gGiAEBEmwKK3MydF9s",
+            "bG1fcG9zdF9wcm9jZXNzaW5nX3RyYW5zbGF0aW9uX29wdGlvbnMYCCABKAsy",
+            "Mi5vbmRld28uczJ0LlMydExsbVBvc3RQcm9jZXNzaW5nVHJhbnNsYXRpb25P",
+            "cHRpb25zSAeIAQESfwo1czJ0X2xsbV9wb3N0X3Byb2Nlc3NpbmdfaW52ZXJz",
+            "ZV9ub3JtYWxpemF0aW9uX29wdGlvbnMYCSABKAsyOy5vbmRld28uczJ0LlMy",
+            "dExsbVBvc3RQcm9jZXNzaW5nSW52ZXJzZU5vcm1hbGl6YXRpb25PcHRpb25z",
+            "SAiIAQEScAotczJ0X2xsbV9wb3N0X3Byb2Nlc3Npbmdfbm9ybWFsaXphdGlv",
+            "bl9vcHRpb25zGAogASgLMjQub25kZXdvLnMydC5TMnRMbG1Qb3N0UHJvY2Vz",
+            "c2luZ05vcm1hbGl6YXRpb25PcHRpb25zSAmIAQEScAotczJ0X2xsbV9wb3N0",
+            "X3Byb2Nlc3Npbmdfc3VtbWFyaXphdGlvbl9vcHRpb25zGAsgASgLMjQub25k",
+            "ZXdvLnMydC5TMnRMbG1Qb3N0UHJvY2Vzc2luZ1N1bW1hcml6YXRpb25PcHRp",
+            "b25zSAqIAQESaAorczJ0X2xsbV9wb3N0X3Byb2Nlc3NpbmdfdXNlcl9wcm9t",
+            "cHRfb3B0aW9ucxgMIAEoCzIuLm9uZGV3by5zMnQuUzJ0TGxtUG9zdFByb2Nl",
+            "c3NpbmdTdWJUYXNrT3B0aW9uc0gLiAEBQikKJ19zMnRfbGxtX3Bvc3RfcHJv",
+            "Y2Vzc2luZ19vcGVuYWlfb3B0aW9uc0IoCiZfczJ0X2xsbV9wb3N0X3Byb2Nl",
+            "c3Npbmdfc3lzdGVtX3Byb21wdEIoCiZfczJ0X2xsbV9wb3N0X3Byb2Nlc3Np",
+            "bmdfZW5kaW5nX3Byb21wdEIpCidfczJ0X2xsbV9wb3N0X3Byb2Nlc3Npbmdf",
+            "Y2FzaW5nX29wdGlvbnNCLgosX3MydF9sbG1fcG9zdF9wcm9jZXNzaW5nX3B1",
+            "bmN0dWF0aW9uX29wdGlvbnNCNgo0X3MydF9sbG1fcG9zdF9wcm9jZXNzaW5n",
+            "X3NwZWxsaW5nX2NvcnJlY3Rpb25fb3B0aW9uc0I2CjRfczJ0X2xsbV9wb3N0",
+            "X3Byb2Nlc3Npbmdfc2VtYW50aWNfY29ycmVjdGlvbl9vcHRpb25zQi4KLF9z",
+            "MnRfbGxtX3Bvc3RfcHJvY2Vzc2luZ190cmFuc2xhdGlvbl9vcHRpb25zQjgK",
+            "Nl9zMnRfbGxtX3Bvc3RfcHJvY2Vzc2luZ19pbnZlcnNlX25vcm1hbGl6YXRp",
+            "b25fb3B0aW9uc0IwCi5fczJ0X2xsbV9wb3N0X3Byb2Nlc3Npbmdfbm9ybWFs",
+            "aXphdGlvbl9vcHRpb25zQjAKLl9zMnRfbGxtX3Bvc3RfcHJvY2Vzc2luZ19z",
+            "dW1tYXJpemF0aW9uX29wdGlvbnNCLgosX3MydF9sbG1fcG9zdF9wcm9jZXNz",
+            "aW5nX3VzZXJfcHJvbXB0X29wdGlvbnMijAEKJlMydExsbVBvc3RQcm9jZXNz",
+            "aW5nVHJhbnNsYXRpb25PcHRpb25zEhMKBmFjdGl2ZRgBIAEoCEgAiAEBEhUK",
+            "CGxhbmd1YWdlGAIgASgJSAGIAQESEwoGcHJvbXB0GAMgASgJSAKIAQFCCQoH",
+            "X2FjdGl2ZUILCglfbGFuZ3VhZ2VCCQoHX3Byb21wdCKHBQovUzJ0TGxtUG9z",
+            "dFByb2Nlc3NpbmdJbnZlcnNlTm9ybWFsaXphdGlvbk9wdGlvbnMSEwoGYWN0",
+            "aXZlGAEgASgISACIAQESQgoFZW1haWwYAiABKAsyLi5vbmRld28uczJ0LlMy",
+            "dExsbVBvc3RQcm9jZXNzaW5nU3ViVGFza09wdGlvbnNIAYgBARJJCgxwaG9u",
+            "ZV9udW1iZXIYAyABKAsyLi5vbmRld28uczJ0LlMydExsbVBvc3RQcm9jZXNz",
+            "aW5nU3ViVGFza09wdGlvbnNIAogBARJKCg1kYXRlX2FuZF90aW1lGAQgASgL",
+            "Mi4ub25kZXdvLnMydC5TMnRMbG1Qb3N0UHJvY2Vzc2luZ1N1YlRhc2tPcHRp",
+            "b25zSAOIAQESTwoSY3JlZGl0X2NhcmRfbnVtYmVyGAUgASgLMi4ub25kZXdv",
+            "LnMydC5TMnRMbG1Qb3N0UHJvY2Vzc2luZ1N1YlRhc2tPcHRpb25zSASIAQES",
+            "UwoWc29jaWFsX3NlY3VyaXR5X251bWJlchgGIAEoCzIuLm9uZGV3by5zMnQu",
+            "UzJ0TGxtUG9zdFByb2Nlc3NpbmdTdWJUYXNrT3B0aW9uc0gFiAEBEkYKCXRp",
+            "bWVfem9uZRgHIAEoCzIuLm9uZGV3by5zMnQuUzJ0TGxtUG9zdFByb2Nlc3Np",
+            "bmdTdWJUYXNrT3B0aW9uc0gGiAEBQgkKB19hY3RpdmVCCAoGX2VtYWlsQg8K",
+            "DV9waG9uZV9udW1iZXJCEAoOX2RhdGVfYW5kX3RpbWVCFQoTX2NyZWRpdF9j",
+            "YXJkX251bWJlckIZChdfc29jaWFsX3NlY3VyaXR5X251bWJlckIMCgpfdGlt",
+            "ZV96b25lIoAFCihTMnRMbG1Qb3N0UHJvY2Vzc2luZ05vcm1hbGl6YXRpb25P",
+            "cHRpb25zEhMKBmFjdGl2ZRgBIAEoCEgAiAEBEkIKBWVtYWlsGAIgASgLMi4u",
+            "b25kZXdvLnMydC5TMnRMbG1Qb3N0UHJvY2Vzc2luZ1N1YlRhc2tPcHRpb25z",
+            "SAGIAQESSQoMcGhvbmVfbnVtYmVyGAMgASgLMi4ub25kZXdvLnMydC5TMnRM",
+            "bG1Qb3N0UHJvY2Vzc2luZ1N1YlRhc2tPcHRpb25zSAKIAQESSgoNZGF0ZV9h",
+            "bmRfdGltZRgEIAEoCzIuLm9uZGV3by5zMnQuUzJ0TGxtUG9zdFByb2Nlc3Np",
+            "bmdTdWJUYXNrT3B0aW9uc0gDiAEBEk8KEmNyZWRpdF9jYXJkX251bWJlchgF",
+            "IAEoCzIuLm9uZGV3by5zMnQuUzJ0TGxtUG9zdFByb2Nlc3NpbmdTdWJUYXNr",
+            "T3B0aW9uc0gEiAEBElMKFnNvY2lhbF9zZWN1cml0eV9udW1iZXIYBiABKAsy",
             "Li5vbmRld28uczJ0LlMydExsbVBvc3RQcm9jZXNzaW5nU3ViVGFza09wdGlv",
-            "bnNIAYgBARJJCgxwaG9uZV9udW1iZXIYAyABKAsyLi5vbmRld28uczJ0LlMy",
-            "dExsbVBvc3RQcm9jZXNzaW5nU3ViVGFza09wdGlvbnNIAogBARJKCg1kYXRl",
-            "X2FuZF90aW1lGAQgASgLMi4ub25kZXdvLnMydC5TMnRMbG1Qb3N0UHJvY2Vz",
-            "c2luZ1N1YlRhc2tPcHRpb25zSAOIAQESTwoSY3JlZGl0X2NhcmRfbnVtYmVy",
-            "GAUgASgLMi4ub25kZXdvLnMydC5TMnRMbG1Qb3N0UHJvY2Vzc2luZ1N1YlRh",
-            "c2tPcHRpb25zSASIAQESUwoWc29jaWFsX3NlY3VyaXR5X251bWJlchgGIAEo",
-            "CzIuLm9uZGV3by5zMnQuUzJ0TGxtUG9zdFByb2Nlc3NpbmdTdWJUYXNrT3B0",
-            "aW9uc0gFiAEBEkYKCXRpbWVfem9uZRgHIAEoCzIuLm9uZGV3by5zMnQuUzJ0",
-            "TGxtUG9zdFByb2Nlc3NpbmdTdWJUYXNrT3B0aW9uc0gGiAEBQgkKB19hY3Rp",
-            "dmVCCAoGX2VtYWlsQg8KDV9waG9uZV9udW1iZXJCEAoOX2RhdGVfYW5kX3Rp",
-            "bWVCFQoTX2NyZWRpdF9jYXJkX251bWJlckIZChdfc29jaWFsX3NlY3VyaXR5",
-            "X251bWJlckIMCgpfdGltZV96b25lIrYBCihTMnRMbG1Qb3N0UHJvY2Vzc2lu",
-            "Z1N1bW1hcml6YXRpb25PcHRpb25zEhMKBmFjdGl2ZRgBIAEoCEgAiAEBEhMK",
-            "BnByb21wdBgCIAEoCUgBiAEBEhYKCW1pbl9jaGFycxgDIAEoBUgCiAEBEhYK",
-            "CW1heF9jaGFycxgEIAEoBUgDiAEBQgkKB19hY3RpdmVCCQoHX3Byb21wdEIM",
-            "CgpfbWluX2NoYXJzQgwKCl9tYXhfY2hhcnMiZAoiUzJ0TGxtUG9zdFByb2Nl",
-            "c3NpbmdTdWJUYXNrT3B0aW9ucxITCgZhY3RpdmUYASABKAhIAIgBARITCgZw",
-            "cm9tcHQYAiABKAlIAYgBAUIJCgdfYWN0aXZlQgkKB19wcm9tcHQiJQoHTG9n",
-            "Z2luZxIMCgR0eXBlGAEgASgJEgwKBHBhdGgYAiABKAkiKwocTGlzdFMydExh",
-            "bmd1YWdlTW9kZWxzUmVxdWVzdBILCgNpZHMYASADKAkiQwoXTGFuZ3VhZ2VN",
-            "b2RlbFBpcGVsaW5lSWQSEwoLcGlwZWxpbmVfaWQYASABKAkSEwoLbW9kZWxf",
-            "bmFtZXMYAiADKAkiXQodTGlzdFMydExhbmd1YWdlTW9kZWxzUmVzcG9uc2US",
-            "PAoPbG1fcGlwZWxpbmVfaWRzGAEgAygLMiMub25kZXdvLnMydC5MYW5ndWFn",
-            "ZU1vZGVsUGlwZWxpbmVJZCI9Ch5DcmVhdGVVc2VyTGFuZ3VhZ2VNb2RlbFJl",
-            "cXVlc3QSGwoTbGFuZ3VhZ2VfbW9kZWxfbmFtZRgBIAEoCSI9Ch5EZWxldGVV",
-            "c2VyTGFuZ3VhZ2VNb2RlbFJlcXVlc3QSGwoTbGFuZ3VhZ2VfbW9kZWxfbmFt",
-            "ZRgBIAEoCSJVCiFBZGREYXRhVG9Vc2VyTGFuZ3VhZ2VNb2RlbFJlcXVlc3QS",
-            "GwoTbGFuZ3VhZ2VfbW9kZWxfbmFtZRgBIAEoCRITCgt6aXBwZWRfZGF0YRgC",
-            "IAEoDCJLCh1UcmFpblVzZXJMYW5ndWFnZU1vZGVsUmVxdWVzdBIbChNsYW5n",
-            "dWFnZV9tb2RlbF9uYW1lGAEgASgJEg0KBW9yZGVyGAIgASgDIjgKJExpc3RT",
-            "MnROb3JtYWxpemF0aW9uUGlwZWxpbmVzUmVxdWVzdBIQCghsYW5ndWFnZRgB",
-            "IAEoCSJMCiVMaXN0UzJ0Tm9ybWFsaXphdGlvblBpcGVsaW5lc1Jlc3BvbnNl",
-            "EiMKG3MydF9ub3JtYWxpemF0aW9uX3BpcGVsaW5lcxgBIAMoCSpNCghEZWNv",
-            "ZGluZxILCgdERUZBVUxUEAASCgoGR1JFRURZEAESFwoTQkVBTV9TRUFSQ0hf",
-            "V0lUSF9MTRACEg8KC0JFQU1fU0VBUkNIEAMqoQIKEEluZmVyZW5jZUJhY2tl",
-            "bmQSHQoZSU5GRVJFTkNFX0JBQ0tFTkRfVU5LTk9XThAAEh0KGUlORkVSRU5D",
-            "RV9CQUNLRU5EX1BZVE9SQ0gQARIaChZJTkZFUkVOQ0VfQkFDS0VORF9GTEFY",
-            "EAISKgomSU5GRVJFTkNFX0JBQ0tFTkRfQ0xPVURfU0VSVklDRV9BTUFaT04Q",
-            "AxIsCihJTkZFUkVOQ0VfQkFDS0VORF9DTE9VRF9TRVJWSUNFX0RFRVBHUkFN",
-            "EAQSKgomSU5GRVJFTkNFX0JBQ0tFTkRfQ0xPVURfU0VSVklDRV9HT09HTEUQ",
-            "BRItCilJTkZFUkVOQ0VfQkFDS0VORF9DTE9VRF9TRVJWSUNFX01JQ1JPU09G",
-            "VBAGKqYBCgtTZXJ2aWNlVGllchIcChhTRVJWSUNFX1RJRVJfVU5TUEVDSUZJ",
-            "RUQQABIVChFTRVJWSUNFX1RJRVJfQVVUTxABEhgKFFNFUlZJQ0VfVElFUl9E",
-            "RUZBVUxUEAISFQoRU0VSVklDRV9USUVSX0ZMRVgQAxIWChJTRVJWSUNFX1RJ",
-            "RVJfU0NBTEUQBBIZChVTRVJWSUNFX1RJRVJfUFJJT1JJVFkQBSpjCglWZXJi",
-            "b3NpdHkSGQoVVkVSQk9TSVRZX1VOU1BFQ0lGSUVEEAASEQoNVkVSQk9TSVRZ",
-            "X0xPVxABEhQKEFZFUkJPU0lUWV9NRURJVU0QAhISCg5WRVJCT1NJVFlfSElH",
-            "SBADKqMBCg9SZWFzb25pbmdFZmZvcnQSIAocUkVBU09OSU5HX0VGRk9SVF9V",
-            "TlNQRUNJRklFRBAAEhwKGFJFQVNPTklOR19FRkZPUlRfTUlOSU1BTBABEhgK",
-            "FFJFQVNPTklOR19FRkZPUlRfTE9XEAISGwoXUkVBU09OSU5HX0VGRk9SVF9N",
-            "RURJVU0QAxIZChVSRUFTT05JTkdfRUZGT1JUX0hJR0gQBCpXCglWYWRNZXRo",
-            "b2QSGgoWVkFEX01FVEhPRF9VTlNQRUNJRklFRBAAEhcKE1ZBRF9NRVRIT0Rf",
-            "UFlBTk5PVEUQARIVChFWQURfTUVUSE9EX1NJTEVSTxACKm8KCVRzZE1ldGhv",
-            "ZBIaChZUU0RfTUVUSE9EX1VOU1BFQ0lGSUVEEAASEwoPVFNEX01FVEhPRF9O",
-            "T05FEAESFwoTVFNEX01FVEhPRF9QWUFOTk9URRACEhgKFFRTRF9NRVRIT0Rf",
-            "V0VTUEVBS0VSEAMy8wsKC1NwZWVjaDJUZXh0ElkKDlRyYW5zY3JpYmVGaWxl",
-            "EiEub25kZXdvLnMydC5UcmFuc2NyaWJlRmlsZVJlcXVlc3QaIi5vbmRld28u",
-            "czJ0LlRyYW5zY3JpYmVGaWxlUmVzcG9uc2UiABJjChBUcmFuc2NyaWJlU3Ry",
-            "ZWFtEiMub25kZXdvLnMydC5UcmFuc2NyaWJlU3RyZWFtUmVxdWVzdBokLm9u",
-            "ZGV3by5zMnQuVHJhbnNjcmliZVN0cmVhbVJlc3BvbnNlIgAoATABEkwKDkdl",
-            "dFMydFBpcGVsaW5lEhkub25kZXdvLnMydC5TMnRQaXBlbGluZUlkGh0ub25k",
-            "ZXdvLnMydC5TcGVlY2gyVGV4dENvbmZpZyIAEk8KEUNyZWF0ZVMydFBpcGVs",
-            "aW5lEh0ub25kZXdvLnMydC5TcGVlY2gyVGV4dENvbmZpZxoZLm9uZGV3by5z",
-            "MnQuUzJ0UGlwZWxpbmVJZCIAEkgKEURlbGV0ZVMydFBpcGVsaW5lEhkub25k",
-            "ZXdvLnMydC5TMnRQaXBlbGluZUlkGhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5",
-            "IgASTAoRVXBkYXRlUzJ0UGlwZWxpbmUSHS5vbmRld28uczJ0LlNwZWVjaDJU",
-            "ZXh0Q29uZmlnGhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5IgASXwoQTGlzdFMy",
-            "dFBpcGVsaW5lcxIjLm9uZGV3by5zMnQuTGlzdFMydFBpcGVsaW5lc1JlcXVl",
-            "c3QaJC5vbmRld28uczJ0Lkxpc3RTMnRQaXBlbGluZXNSZXNwb25zZSIAEl8K",
-            "EExpc3RTMnRMYW5ndWFnZXMSIy5vbmRld28uczJ0Lkxpc3RTMnRMYW5ndWFn",
-            "ZXNSZXF1ZXN0GiQub25kZXdvLnMydC5MaXN0UzJ0TGFuZ3VhZ2VzUmVzcG9u",
-            "c2UiABJZCg5MaXN0UzJ0RG9tYWlucxIhLm9uZGV3by5zMnQuTGlzdFMydERv",
-            "bWFpbnNSZXF1ZXN0GiIub25kZXdvLnMydC5MaXN0UzJ0RG9tYWluc1Jlc3Bv",
-            "bnNlIgASUQoOR2V0U2VydmljZUluZm8SFi5nb29nbGUucHJvdG9idWYuRW1w",
-            "dHkaJS5vbmRld28uczJ0LlMydEdldFNlcnZpY2VJbmZvUmVzcG9uc2UiABJu",
-            "ChVMaXN0UzJ0TGFuZ3VhZ2VNb2RlbHMSKC5vbmRld28uczJ0Lkxpc3RTMnRM",
-            "YW5ndWFnZU1vZGVsc1JlcXVlc3QaKS5vbmRld28uczJ0Lkxpc3RTMnRMYW5n",
-            "dWFnZU1vZGVsc1Jlc3BvbnNlIgASXwoXQ3JlYXRlVXNlckxhbmd1YWdlTW9k",
-            "ZWwSKi5vbmRld28uczJ0LkNyZWF0ZVVzZXJMYW5ndWFnZU1vZGVsUmVxdWVz",
-            "dBoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eSIAEl8KF0RlbGV0ZVVzZXJMYW5n",
-            "dWFnZU1vZGVsEioub25kZXdvLnMydC5EZWxldGVVc2VyTGFuZ3VhZ2VNb2Rl",
-            "bFJlcXVlc3QaFi5nb29nbGUucHJvdG9idWYuRW1wdHkiABJlChpBZGREYXRh",
-            "VG9Vc2VyTGFuZ3VhZ2VNb2RlbBItLm9uZGV3by5zMnQuQWRkRGF0YVRvVXNl",
-            "ckxhbmd1YWdlTW9kZWxSZXF1ZXN0GhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5",
-            "IgASXQoWVHJhaW5Vc2VyTGFuZ3VhZ2VNb2RlbBIpLm9uZGV3by5zMnQuVHJh",
-            "aW5Vc2VyTGFuZ3VhZ2VNb2RlbFJlcXVlc3QaFi5nb29nbGUucHJvdG9idWYu",
-            "RW1wdHkiABKEAQodTGlzdFMydE5vcm1hbGl6YXRpb25QaXBlbGluZXMSMC5v",
-            "bmRld28uczJ0Lkxpc3RTMnROb3JtYWxpemF0aW9uUGlwZWxpbmVzUmVxdWVz",
-            "dBoxLm9uZGV3by5zMnQuTGlzdFMydE5vcm1hbGl6YXRpb25QaXBlbGluZXNS",
-            "ZXNwb25zZWIGcHJvdG8z"));
+            "bnNIBYgBARJGCgl0aW1lX3pvbmUYByABKAsyLi5vbmRld28uczJ0LlMydExs",
+            "bVBvc3RQcm9jZXNzaW5nU3ViVGFza09wdGlvbnNIBogBAUIJCgdfYWN0aXZl",
+            "QggKBl9lbWFpbEIPCg1fcGhvbmVfbnVtYmVyQhAKDl9kYXRlX2FuZF90aW1l",
+            "QhUKE19jcmVkaXRfY2FyZF9udW1iZXJCGQoXX3NvY2lhbF9zZWN1cml0eV9u",
+            "dW1iZXJCDAoKX3RpbWVfem9uZSK2AQooUzJ0TGxtUG9zdFByb2Nlc3NpbmdT",
+            "dW1tYXJpemF0aW9uT3B0aW9ucxITCgZhY3RpdmUYASABKAhIAIgBARITCgZw",
+            "cm9tcHQYAiABKAlIAYgBARIWCgltaW5fY2hhcnMYAyABKAVIAogBARIWCglt",
+            "YXhfY2hhcnMYBCABKAVIA4gBAUIJCgdfYWN0aXZlQgkKB19wcm9tcHRCDAoK",
+            "X21pbl9jaGFyc0IMCgpfbWF4X2NoYXJzImQKIlMydExsbVBvc3RQcm9jZXNz",
+            "aW5nU3ViVGFza09wdGlvbnMSEwoGYWN0aXZlGAEgASgISACIAQESEwoGcHJv",
+            "bXB0GAIgASgJSAGIAQFCCQoHX2FjdGl2ZUIJCgdfcHJvbXB0IiUKB0xvZ2dp",
+            "bmcSDAoEdHlwZRgBIAEoCRIMCgRwYXRoGAIgASgJIisKHExpc3RTMnRMYW5n",
+            "dWFnZU1vZGVsc1JlcXVlc3QSCwoDaWRzGAEgAygJIkMKF0xhbmd1YWdlTW9k",
+            "ZWxQaXBlbGluZUlkEhMKC3BpcGVsaW5lX2lkGAEgASgJEhMKC21vZGVsX25h",
+            "bWVzGAIgAygJIl0KHUxpc3RTMnRMYW5ndWFnZU1vZGVsc1Jlc3BvbnNlEjwK",
+            "D2xtX3BpcGVsaW5lX2lkcxgBIAMoCzIjLm9uZGV3by5zMnQuTGFuZ3VhZ2VN",
+            "b2RlbFBpcGVsaW5lSWQiPQoeQ3JlYXRlVXNlckxhbmd1YWdlTW9kZWxSZXF1",
+            "ZXN0EhsKE2xhbmd1YWdlX21vZGVsX25hbWUYASABKAkiPQoeRGVsZXRlVXNl",
+            "ckxhbmd1YWdlTW9kZWxSZXF1ZXN0EhsKE2xhbmd1YWdlX21vZGVsX25hbWUY",
+            "ASABKAkiVQohQWRkRGF0YVRvVXNlckxhbmd1YWdlTW9kZWxSZXF1ZXN0EhsK",
+            "E2xhbmd1YWdlX21vZGVsX25hbWUYASABKAkSEwoLemlwcGVkX2RhdGEYAiAB",
+            "KAwiSwodVHJhaW5Vc2VyTGFuZ3VhZ2VNb2RlbFJlcXVlc3QSGwoTbGFuZ3Vh",
+            "Z2VfbW9kZWxfbmFtZRgBIAEoCRINCgVvcmRlchgCIAEoAyI4CiRMaXN0UzJ0",
+            "Tm9ybWFsaXphdGlvblBpcGVsaW5lc1JlcXVlc3QSEAoIbGFuZ3VhZ2UYASAB",
+            "KAkiTAolTGlzdFMydE5vcm1hbGl6YXRpb25QaXBlbGluZXNSZXNwb25zZRIj",
+            "ChtzMnRfbm9ybWFsaXphdGlvbl9waXBlbGluZXMYASADKAkqTQoIRGVjb2Rp",
+            "bmcSCwoHREVGQVVMVBAAEgoKBkdSRUVEWRABEhcKE0JFQU1fU0VBUkNIX1dJ",
+            "VEhfTE0QAhIPCgtCRUFNX1NFQVJDSBADKqECChBJbmZlcmVuY2VCYWNrZW5k",
+            "Eh0KGUlORkVSRU5DRV9CQUNLRU5EX1VOS05PV04QABIdChlJTkZFUkVOQ0Vf",
+            "QkFDS0VORF9QWVRPUkNIEAESGgoWSU5GRVJFTkNFX0JBQ0tFTkRfRkxBWBAC",
+            "EioKJklORkVSRU5DRV9CQUNLRU5EX0NMT1VEX1NFUlZJQ0VfQU1BWk9OEAMS",
+            "LAooSU5GRVJFTkNFX0JBQ0tFTkRfQ0xPVURfU0VSVklDRV9ERUVQR1JBTRAE",
+            "EioKJklORkVSRU5DRV9CQUNLRU5EX0NMT1VEX1NFUlZJQ0VfR09PR0xFEAUS",
+            "LQopSU5GRVJFTkNFX0JBQ0tFTkRfQ0xPVURfU0VSVklDRV9NSUNST1NPRlQQ",
+            "BiqmAQoLU2VydmljZVRpZXISHAoYU0VSVklDRV9USUVSX1VOU1BFQ0lGSUVE",
+            "EAASFQoRU0VSVklDRV9USUVSX0FVVE8QARIYChRTRVJWSUNFX1RJRVJfREVG",
+            "QVVMVBACEhUKEVNFUlZJQ0VfVElFUl9GTEVYEAMSFgoSU0VSVklDRV9USUVS",
+            "X1NDQUxFEAQSGQoVU0VSVklDRV9USUVSX1BSSU9SSVRZEAUqYwoJVmVyYm9z",
+            "aXR5EhkKFVZFUkJPU0lUWV9VTlNQRUNJRklFRBAAEhEKDVZFUkJPU0lUWV9M",
+            "T1cQARIUChBWRVJCT1NJVFlfTUVESVVNEAISEgoOVkVSQk9TSVRZX0hJR0gQ",
+            "AyqjAQoPUmVhc29uaW5nRWZmb3J0EiAKHFJFQVNPTklOR19FRkZPUlRfVU5T",
+            "UEVDSUZJRUQQABIcChhSRUFTT05JTkdfRUZGT1JUX01JTklNQUwQARIYChRS",
+            "RUFTT05JTkdfRUZGT1JUX0xPVxACEhsKF1JFQVNPTklOR19FRkZPUlRfTUVE",
+            "SVVNEAMSGQoVUkVBU09OSU5HX0VGRk9SVF9ISUdIEAQqVwoJVmFkTWV0aG9k",
+            "EhoKFlZBRF9NRVRIT0RfVU5TUEVDSUZJRUQQABIXChNWQURfTUVUSE9EX1BZ",
+            "QU5OT1RFEAESFQoRVkFEX01FVEhPRF9TSUxFUk8QAipvCglUc2RNZXRob2QS",
+            "GgoWVFNEX01FVEhPRF9VTlNQRUNJRklFRBAAEhMKD1RTRF9NRVRIT0RfTk9O",
+            "RRABEhcKE1RTRF9NRVRIT0RfUFlBTk5PVEUQAhIYChRUU0RfTUVUSE9EX1dF",
+            "U1BFQUtFUhADMvMLCgtTcGVlY2gyVGV4dBJZCg5UcmFuc2NyaWJlRmlsZRIh",
+            "Lm9uZGV3by5zMnQuVHJhbnNjcmliZUZpbGVSZXF1ZXN0GiIub25kZXdvLnMy",
+            "dC5UcmFuc2NyaWJlRmlsZVJlc3BvbnNlIgASYwoQVHJhbnNjcmliZVN0cmVh",
+            "bRIjLm9uZGV3by5zMnQuVHJhbnNjcmliZVN0cmVhbVJlcXVlc3QaJC5vbmRl",
+            "d28uczJ0LlRyYW5zY3JpYmVTdHJlYW1SZXNwb25zZSIAKAEwARJMCg5HZXRT",
+            "MnRQaXBlbGluZRIZLm9uZGV3by5zMnQuUzJ0UGlwZWxpbmVJZBodLm9uZGV3",
+            "by5zMnQuU3BlZWNoMlRleHRDb25maWciABJPChFDcmVhdGVTMnRQaXBlbGlu",
+            "ZRIdLm9uZGV3by5zMnQuU3BlZWNoMlRleHRDb25maWcaGS5vbmRld28uczJ0",
+            "LlMydFBpcGVsaW5lSWQiABJIChFEZWxldGVTMnRQaXBlbGluZRIZLm9uZGV3",
+            "by5zMnQuUzJ0UGlwZWxpbmVJZBoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eSIA",
+            "EkwKEVVwZGF0ZVMydFBpcGVsaW5lEh0ub25kZXdvLnMydC5TcGVlY2gyVGV4",
+            "dENvbmZpZxoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eSIAEl8KEExpc3RTMnRQ",
+            "aXBlbGluZXMSIy5vbmRld28uczJ0Lkxpc3RTMnRQaXBlbGluZXNSZXF1ZXN0",
+            "GiQub25kZXdvLnMydC5MaXN0UzJ0UGlwZWxpbmVzUmVzcG9uc2UiABJfChBM",
+            "aXN0UzJ0TGFuZ3VhZ2VzEiMub25kZXdvLnMydC5MaXN0UzJ0TGFuZ3VhZ2Vz",
+            "UmVxdWVzdBokLm9uZGV3by5zMnQuTGlzdFMydExhbmd1YWdlc1Jlc3BvbnNl",
+            "IgASWQoOTGlzdFMydERvbWFpbnMSIS5vbmRld28uczJ0Lkxpc3RTMnREb21h",
+            "aW5zUmVxdWVzdBoiLm9uZGV3by5zMnQuTGlzdFMydERvbWFpbnNSZXNwb25z",
+            "ZSIAElEKDkdldFNlcnZpY2VJbmZvEhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5",
+            "GiUub25kZXdvLnMydC5TMnRHZXRTZXJ2aWNlSW5mb1Jlc3BvbnNlIgASbgoV",
+            "TGlzdFMydExhbmd1YWdlTW9kZWxzEigub25kZXdvLnMydC5MaXN0UzJ0TGFu",
+            "Z3VhZ2VNb2RlbHNSZXF1ZXN0Gikub25kZXdvLnMydC5MaXN0UzJ0TGFuZ3Vh",
+            "Z2VNb2RlbHNSZXNwb25zZSIAEl8KF0NyZWF0ZVVzZXJMYW5ndWFnZU1vZGVs",
+            "Eioub25kZXdvLnMydC5DcmVhdGVVc2VyTGFuZ3VhZ2VNb2RlbFJlcXVlc3Qa",
+            "Fi5nb29nbGUucHJvdG9idWYuRW1wdHkiABJfChdEZWxldGVVc2VyTGFuZ3Vh",
+            "Z2VNb2RlbBIqLm9uZGV3by5zMnQuRGVsZXRlVXNlckxhbmd1YWdlTW9kZWxS",
+            "ZXF1ZXN0GhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5IgASZQoaQWRkRGF0YVRv",
+            "VXNlckxhbmd1YWdlTW9kZWwSLS5vbmRld28uczJ0LkFkZERhdGFUb1VzZXJM",
+            "YW5ndWFnZU1vZGVsUmVxdWVzdBoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eSIA",
+            "El0KFlRyYWluVXNlckxhbmd1YWdlTW9kZWwSKS5vbmRld28uczJ0LlRyYWlu",
+            "VXNlckxhbmd1YWdlTW9kZWxSZXF1ZXN0GhYuZ29vZ2xlLnByb3RvYnVmLkVt",
+            "cHR5IgAShAEKHUxpc3RTMnROb3JtYWxpemF0aW9uUGlwZWxpbmVzEjAub25k",
+            "ZXdvLnMydC5MaXN0UzJ0Tm9ybWFsaXphdGlvblBpcGVsaW5lc1JlcXVlc3Qa",
+            "MS5vbmRld28uczJ0Lkxpc3RTMnROb3JtYWxpemF0aW9uUGlwZWxpbmVzUmVz",
+            "cG9uc2ViBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Ondewo.S2T.Decoding), typeof(global::Ondewo.S2T.InferenceBackend), typeof(global::Ondewo.S2T.ServiceTier), typeof(global::Ondewo.S2T.Verbosity), typeof(global::Ondewo.S2T.ReasoningEffort), typeof(global::Ondewo.S2T.VadMethod), typeof(global::Ondewo.S2T.TsdMethod), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -504,7 +525,7 @@ namespace Ondewo.S2T {
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.S2tCloudProviderConfigDeepgram), global::Ondewo.S2T.S2tCloudProviderConfigDeepgram.Parser, new[]{ "Punctuate", "SmartFormat", "Numerals", "Measurements", "Dictation" }, new[]{ "Punctuate", "SmartFormat", "Numerals", "Measurements", "Dictation" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.S2tCloudProviderConfigGoogle), global::Ondewo.S2T.S2tCloudProviderConfigGoogle.Parser, new[]{ "EnableAutomaticPunctuation", "EnableWordTimeOffsets", "EnableWordConfidence", "TranscriptNormalization", "MaxAlternatives" }, new[]{ "EnableAutomaticPunctuation", "EnableWordTimeOffsets", "EnableWordConfidence", "TranscriptNormalization", "MaxAlternatives" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.S2tCloudProviderConfigMicrosoft), global::Ondewo.S2T.S2tCloudProviderConfigMicrosoft.Parser, new[]{ "UseFastTranscriptionApi", "UseDetailedOutputFormat" }, new[]{ "UseFastTranscriptionApi", "UseDetailedOutputFormat" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.TranscriptionReturnOptions), global::Ondewo.S2T.TranscriptionReturnOptions.Parser, new[]{ "ReturnStartOfSpeech", "ReturnAudio", "ReturnConfidenceScore", "ReturnAlternativeTranscriptions", "ReturnAlternativeTranscriptionsNr", "ReturnAlternativeWords", "ReturnAlternativeWordsNr", "ReturnWordTiming", "ReturnEndOfSpeechCandidate" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.TranscriptionReturnOptions), global::Ondewo.S2T.TranscriptionReturnOptions.Parser, new[]{ "ReturnStartOfSpeech", "ReturnAudio", "ReturnConfidenceScore", "ReturnAlternativeTranscriptions", "ReturnAlternativeTranscriptionsNr", "ReturnAlternativeWords", "ReturnAlternativeWordsNr", "ReturnWordTiming", "ReturnEndOfSpeechCandidate", "ReturnTurnDecisions" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.UtteranceDetectionOptions), global::Ondewo.S2T.UtteranceDetectionOptions.Parser, new[]{ "TranscribeNotFinal", "NextChunkTimeout", "TurnDetection", "MinAudioChunkSize", "TranscribeNotFinalPeriodSeconds" }, new[]{ "OneofTranscribeNotFinal", "OneofTurnDetection", "MinAudioChunkSize", "TranscribeNotFinalPeriodSeconds" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.PostProcessingOptions), global::Ondewo.S2T.PostProcessingOptions.Parser, new[]{ "SpellingCorrection", "Normalize", "Config", "LlmPostProcessing" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.Transcription), global::Ondewo.S2T.Transcription.Parser, new[]{ "Transcription_", "ConfidenceScore", "Words", "Alternatives" }, null, null, null, null),
@@ -512,7 +533,8 @@ namespace Ondewo.S2T {
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.WordDetail), global::Ondewo.S2T.WordDetail.Parser, new[]{ "StartTime", "EndTime", "Word", "Confidence", "WordAlternatives" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.WordAlternative), global::Ondewo.S2T.WordAlternative.Parser, new[]{ "Word", "Confidence" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.TranscribeStreamRequest), global::Ondewo.S2T.TranscribeStreamRequest.Parser, new[]{ "AudioChunk", "EndOfStream", "Config", "MuteAudio" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.TranscribeStreamResponse), global::Ondewo.S2T.TranscribeStreamResponse.Parser, new[]{ "Transcriptions", "Time", "Final", "ReturnAudio", "Audio", "UtteranceStart", "AudioUuid", "EndOfSpeechCandidate", "Config" }, new[]{ "OneofConfig" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.TranscribeStreamResponse), global::Ondewo.S2T.TranscribeStreamResponse.Parser, new[]{ "Transcriptions", "Time", "Final", "ReturnAudio", "Audio", "UtteranceStart", "AudioUuid", "EndOfSpeechCandidate", "TurnDecision", "Config" }, new[]{ "OneofConfig" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.TurnDecision), global::Ondewo.S2T.TurnDecision.Parser, new[]{ "Outcome", "TurnDetector", "EndOfTurnProbability", "EndOfTurnProbabilityThreshold", "SilenceSeconds" }, new[]{ "EndOfTurnProbability", "EndOfTurnProbabilityThreshold" }, new[]{ typeof(global::Ondewo.S2T.TurnDecision.Types.Outcome), typeof(global::Ondewo.S2T.TurnDecision.Types.TurnDetector) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.TranscribeFileRequest), global::Ondewo.S2T.TranscribeFileRequest.Parser, new[]{ "AudioFile", "Config" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.TranscribeFileResponse), global::Ondewo.S2T.TranscribeFileResponse.Parser, new[]{ "Transcriptions", "Time", "AudioUuid" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Ondewo.S2T.S2tPipelineId), global::Ondewo.S2T.S2tPipelineId.Parser, new[]{ "Id" }, null, null, null, null),
@@ -639,7 +661,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Latency tier to use for processing an OpenAI request. Affects cost and throughput.&lt;/p>
+  /// Latency tier to use for processing an OpenAI request. Affects cost and throughput.
   /// </summary>
   public enum ServiceTier {
     /// <summary>
@@ -669,7 +691,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Verbosity level for the response output.&lt;/p>
+  /// Verbosity level for the response output.
   /// </summary>
   public enum Verbosity {
     /// <summary>
@@ -691,7 +713,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Effort level for reasoning models (e.g., o1, o3). Controls the trade-off between speed and quality.&lt;/p>
+  /// Effort level for reasoning models (e.g., o1, o3). Controls the trade-off between speed and quality.
   /// </summary>
   public enum ReasoningEffort {
     /// <summary>
@@ -717,7 +739,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>VadMethod selects the model used to split the audio stream into utterances.&lt;/p>
+  /// VadMethod selects the model used to split the audio stream into utterances.
   /// </summary>
   public enum VadMethod {
     /// <summary>
@@ -736,9 +758,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>TsdMethod selects the model used for target-speaker detection (TSD): deciding whether a
-  /// newly detected utterance came from the main speaker of the call, so that speech from anyone
-  /// else (crosstalk, background speakers, barge-in) can be rejected.&lt;/p>
+  /// TsdMethod selects the model used for target-speaker detection (TSD): deciding whether a newly detected utterance came from the main speaker of the call, so that speech from anyone else (crosstalk, background speakers, barge-in) can be rejected.
   /// </summary>
   public enum TsdMethod {
     /// <summary>
@@ -770,7 +790,7 @@ namespace Ondewo.S2T {
 
   #region Messages
   /// <summary>
-  /// &lt;p>Configuration for a request to transcribe audio&lt;/p>
+  /// Configuration for a request to transcribe audio
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TranscribeRequestConfig : pb::IMessage<TranscribeRequestConfig>
@@ -1667,7 +1687,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration for cloud provider settings for Speech-to-Text (S2T).&lt;/p>
+  /// Configuration for cloud provider settings for Speech-to-Text (S2T).
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tCloudProviderConfig : pb::IMessage<S2tCloudProviderConfig>
@@ -2027,7 +2047,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration details specific to the Amazon web service speech-to-text provider.&lt;/p>
+  /// Configuration details specific to the Amazon web service speech-to-text provider.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tCloudProviderConfigAmazon : pb::IMessage<S2tCloudProviderConfigAmazon>
@@ -2417,7 +2437,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration details specific to the Deepgram speech-to-text provider.&lt;/p>
+  /// Configuration details specific to the Deepgram speech-to-text provider.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tCloudProviderConfigDeepgram : pb::IMessage<S2tCloudProviderConfigDeepgram>
@@ -2864,7 +2884,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration details specific to the Google speech-to-text provider.&lt;/p>
+  /// Configuration details specific to the Google speech-to-text provider.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tCloudProviderConfigGoogle : pb::IMessage<S2tCloudProviderConfigGoogle>
@@ -3311,7 +3331,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration details specific to the Microsoft Azure speech-to-text provider.&lt;/p>
+  /// Configuration details specific to the Microsoft Azure speech-to-text provider.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tCloudProviderConfigMicrosoft : pb::IMessage<S2tCloudProviderConfigMicrosoft>
@@ -3590,7 +3610,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration of the return values of a transcribe request&lt;/p>
+  /// Configuration of the return values of a transcribe request
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TranscriptionReturnOptions : pb::IMessage<TranscriptionReturnOptions>
@@ -3636,6 +3656,7 @@ namespace Ondewo.S2T {
       returnAlternativeWordsNr_ = other.returnAlternativeWordsNr_;
       returnWordTiming_ = other.returnWordTiming_;
       returnEndOfSpeechCandidate_ = other.returnEndOfSpeechCandidate_;
+      returnTurnDecisions_ = other.returnTurnDecisions_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -3786,6 +3807,26 @@ namespace Ondewo.S2T {
       }
     }
 
+    /// <summary>Field number for the "return_turn_decisions" field.</summary>
+    public const int ReturnTurnDecisionsFieldNumber = 10;
+    private bool returnTurnDecisions_;
+    /// <summary>
+    /// Optional. Whether the server reports its turn decisions on a stream (see
+    /// &lt;code>TranscribeStreamResponse.turn_decision&lt;/code> for what is sent and when): why each utterance ended, and
+    /// each verdict of the turn detector that kept an utterance open. Only used in TranscribeStream. Meant for
+    /// diagnosis, e.g. a test console. Fixed per stream like &lt;code>return_end_of_speech_candidate&lt;/code>: a later
+    /// &lt;code>return_options&lt;/code> block replaces every return option at once and must repeat this field. Defaults to
+    /// false: no decision is sent, exactly as before this field existed.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool ReturnTurnDecisions {
+      get { return returnTurnDecisions_; }
+      set {
+        returnTurnDecisions_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -3810,6 +3851,7 @@ namespace Ondewo.S2T {
       if (ReturnAlternativeWordsNr != other.ReturnAlternativeWordsNr) return false;
       if (ReturnWordTiming != other.ReturnWordTiming) return false;
       if (ReturnEndOfSpeechCandidate != other.ReturnEndOfSpeechCandidate) return false;
+      if (ReturnTurnDecisions != other.ReturnTurnDecisions) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -3826,6 +3868,7 @@ namespace Ondewo.S2T {
       if (ReturnAlternativeWordsNr != 0) hash ^= ReturnAlternativeWordsNr.GetHashCode();
       if (ReturnWordTiming != false) hash ^= ReturnWordTiming.GetHashCode();
       if (ReturnEndOfSpeechCandidate != false) hash ^= ReturnEndOfSpeechCandidate.GetHashCode();
+      if (ReturnTurnDecisions != false) hash ^= ReturnTurnDecisions.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -3880,6 +3923,10 @@ namespace Ondewo.S2T {
         output.WriteRawTag(72);
         output.WriteBool(ReturnEndOfSpeechCandidate);
       }
+      if (ReturnTurnDecisions != false) {
+        output.WriteRawTag(80);
+        output.WriteBool(ReturnTurnDecisions);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3926,6 +3973,10 @@ namespace Ondewo.S2T {
         output.WriteRawTag(72);
         output.WriteBool(ReturnEndOfSpeechCandidate);
       }
+      if (ReturnTurnDecisions != false) {
+        output.WriteRawTag(80);
+        output.WriteBool(ReturnTurnDecisions);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -3961,6 +4012,9 @@ namespace Ondewo.S2T {
         size += 1 + 1;
       }
       if (ReturnEndOfSpeechCandidate != false) {
+        size += 1 + 1;
+      }
+      if (ReturnTurnDecisions != false) {
         size += 1 + 1;
       }
       if (_unknownFields != null) {
@@ -4001,6 +4055,9 @@ namespace Ondewo.S2T {
       }
       if (other.ReturnEndOfSpeechCandidate != false) {
         ReturnEndOfSpeechCandidate = other.ReturnEndOfSpeechCandidate;
+      }
+      if (other.ReturnTurnDecisions != false) {
+        ReturnTurnDecisions = other.ReturnTurnDecisions;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -4055,6 +4112,10 @@ namespace Ondewo.S2T {
           }
           case 72: {
             ReturnEndOfSpeechCandidate = input.ReadBool();
+            break;
+          }
+          case 80: {
+            ReturnTurnDecisions = input.ReadBool();
             break;
           }
         }
@@ -4112,6 +4173,10 @@ namespace Ondewo.S2T {
             ReturnEndOfSpeechCandidate = input.ReadBool();
             break;
           }
+          case 80: {
+            ReturnTurnDecisions = input.ReadBool();
+            break;
+          }
         }
       }
     }
@@ -4120,7 +4185,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration of the options to detect utterances&lt;/p>
+  /// Configuration of the options to detect utterances
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class UtteranceDetectionOptions : pb::IMessage<UtteranceDetectionOptions>
@@ -4618,7 +4683,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration of the post-processing options&lt;/p>
+  /// Configuration of the post-processing options
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class PostProcessingOptions : pb::IMessage<PostProcessingOptions>
@@ -4952,7 +5017,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>The transcription message&lt;/p>
+  /// The transcription message
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Transcription : pb::IMessage<Transcription>
@@ -5255,7 +5320,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>The alternative transcription message&lt;/p>
+  /// The alternative transcription message
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TranscriptionAlternative : pb::IMessage<TranscriptionAlternative>
@@ -5529,7 +5594,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>WordDetail provides word-specific information for recognized words.&lt;/p>
+  /// WordDetail provides word-specific information for recognized words.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class WordDetail : pb::IMessage<WordDetail>
@@ -5884,7 +5949,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>The word alternative message&lt;/p>
+  /// The word alternative message
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class WordAlternative : pb::IMessage<WordAlternative>
@@ -6128,7 +6193,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Request to transcribe an audio stream&lt;/p>
+  /// Request to transcribe an audio stream
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TranscribeStreamRequest : pb::IMessage<TranscribeStreamRequest>
@@ -6461,7 +6526,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>The response message of a stream transcription&lt;/p>
+  /// The response message of a stream transcription
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TranscribeStreamResponse : pb::IMessage<TranscribeStreamResponse>
@@ -6506,6 +6571,7 @@ namespace Ondewo.S2T {
       utteranceStart_ = other.utteranceStart_;
       audioUuid_ = other.audioUuid_;
       endOfSpeechCandidate_ = other.endOfSpeechCandidate_;
+      turnDecision_ = other.turnDecision_ != null ? other.turnDecision_.Clone() : null;
       switch (other.OneofConfigCase) {
         case OneofConfigOneofCase.Config:
           Config = other.Config.Clone();
@@ -6652,6 +6718,27 @@ namespace Ondewo.S2T {
       }
     }
 
+    /// <summary>Field number for the "turn_decision" field.</summary>
+    public const int TurnDecisionFieldNumber = 10;
+    private global::Ondewo.S2T.TurnDecision turnDecision_;
+    /// <summary>
+    /// The server's decision about the caller's turn on this chunk. Sent only when the request set
+    /// &lt;code>TranscriptionReturnOptions.return_turn_decisions&lt;/code>: on every final, saying why the utterance ended,
+    /// and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+    /// guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+    /// non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+    /// nothing, one non-final response carries it with the text so far in &lt;code>transcriptions&lt;/code>. Unset
+    /// otherwise.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Ondewo.S2T.TurnDecision TurnDecision {
+      get { return turnDecision_; }
+      set {
+        turnDecision_ = value;
+      }
+    }
+
     /// <summary>Field number for the "config" field.</summary>
     public const int ConfigFieldNumber = 8;
     /// <summary>
@@ -6710,6 +6797,7 @@ namespace Ondewo.S2T {
       if (UtteranceStart != other.UtteranceStart) return false;
       if (AudioUuid != other.AudioUuid) return false;
       if (EndOfSpeechCandidate != other.EndOfSpeechCandidate) return false;
+      if (!object.Equals(TurnDecision, other.TurnDecision)) return false;
       if (!object.Equals(Config, other.Config)) return false;
       if (OneofConfigCase != other.OneofConfigCase) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -6727,6 +6815,7 @@ namespace Ondewo.S2T {
       if (UtteranceStart != false) hash ^= UtteranceStart.GetHashCode();
       if (AudioUuid.Length != 0) hash ^= AudioUuid.GetHashCode();
       if (EndOfSpeechCandidate != false) hash ^= EndOfSpeechCandidate.GetHashCode();
+      if (turnDecision_ != null) hash ^= TurnDecision.GetHashCode();
       if (oneofConfigCase_ == OneofConfigOneofCase.Config) hash ^= Config.GetHashCode();
       hash ^= (int) oneofConfigCase_;
       if (_unknownFields != null) {
@@ -6780,6 +6869,10 @@ namespace Ondewo.S2T {
         output.WriteRawTag(72);
         output.WriteBool(EndOfSpeechCandidate);
       }
+      if (turnDecision_ != null) {
+        output.WriteRawTag(82);
+        output.WriteMessage(TurnDecision);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -6823,6 +6916,10 @@ namespace Ondewo.S2T {
         output.WriteRawTag(72);
         output.WriteBool(EndOfSpeechCandidate);
       }
+      if (turnDecision_ != null) {
+        output.WriteRawTag(82);
+        output.WriteMessage(TurnDecision);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -6854,6 +6951,9 @@ namespace Ondewo.S2T {
       }
       if (EndOfSpeechCandidate != false) {
         size += 1 + 1;
+      }
+      if (turnDecision_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(TurnDecision);
       }
       if (oneofConfigCase_ == OneofConfigOneofCase.Config) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Config);
@@ -6891,6 +6991,12 @@ namespace Ondewo.S2T {
       }
       if (other.EndOfSpeechCandidate != false) {
         EndOfSpeechCandidate = other.EndOfSpeechCandidate;
+      }
+      if (other.turnDecision_ != null) {
+        if (turnDecision_ == null) {
+          TurnDecision = new global::Ondewo.S2T.TurnDecision();
+        }
+        TurnDecision.MergeFrom(other.TurnDecision);
       }
       switch (other.OneofConfigCase) {
         case OneofConfigOneofCase.Config:
@@ -6961,6 +7067,13 @@ namespace Ondewo.S2T {
             EndOfSpeechCandidate = input.ReadBool();
             break;
           }
+          case 82: {
+            if (turnDecision_ == null) {
+              TurnDecision = new global::Ondewo.S2T.TurnDecision();
+            }
+            input.ReadMessage(TurnDecision);
+            break;
+          }
         }
       }
     #endif
@@ -7021,6 +7134,13 @@ namespace Ondewo.S2T {
             EndOfSpeechCandidate = input.ReadBool();
             break;
           }
+          case 82: {
+            if (turnDecision_ == null) {
+              TurnDecision = new global::Ondewo.S2T.TurnDecision();
+            }
+            input.ReadMessage(TurnDecision);
+            break;
+          }
         }
       }
     }
@@ -7029,7 +7149,507 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>A request to transcribe an audio file&lt;/p>
+  /// TurnDecision is what the server decided about the caller's turn on one chunk of a stream (see &lt;code>TranscribeStreamResponse.turn_decision&lt;/code>): why an utterance ended, or why it was kept open.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class TurnDecision : pb::IMessage<TurnDecision>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<TurnDecision> _parser = new pb::MessageParser<TurnDecision>(() => new TurnDecision());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<TurnDecision> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[15]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TurnDecision() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TurnDecision(TurnDecision other) : this() {
+      _hasBits0 = other._hasBits0;
+      outcome_ = other.outcome_;
+      turnDetector_ = other.turnDetector_;
+      endOfTurnProbability_ = other.endOfTurnProbability_;
+      endOfTurnProbabilityThreshold_ = other.endOfTurnProbabilityThreshold_;
+      silenceSeconds_ = other.silenceSeconds_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TurnDecision Clone() {
+      return new TurnDecision(this);
+    }
+
+    /// <summary>Field number for the "outcome" field.</summary>
+    public const int OutcomeFieldNumber = 1;
+    private global::Ondewo.S2T.TurnDecision.Types.Outcome outcome_ = global::Ondewo.S2T.TurnDecision.Types.Outcome.Unspecified;
+    /// <summary>
+    /// What the server decided.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Ondewo.S2T.TurnDecision.Types.Outcome Outcome {
+      get { return outcome_; }
+      set {
+        outcome_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "turn_detector" field.</summary>
+    public const int TurnDetectorFieldNumber = 2;
+    private global::Ondewo.S2T.TurnDecision.Types.TurnDetector turnDetector_ = global::Ondewo.S2T.TurnDecision.Types.TurnDetector.Unspecified;
+    /// <summary>
+    /// The turn detector of the stream, also on outcomes it did not decide (e.g. &lt;code>OUTCOME_SILENCE_LIMIT&lt;/code>).
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Ondewo.S2T.TurnDecision.Types.TurnDetector TurnDetector {
+      get { return turnDetector_; }
+      set {
+        turnDetector_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "end_of_turn_probability" field.</summary>
+    public const int EndOfTurnProbabilityFieldNumber = 3;
+    private readonly static float EndOfTurnProbabilityDefaultValue = 0F;
+
+    private float endOfTurnProbability_;
+    /// <summary>
+    /// The end-of-turn probability the turn detector gave on this chunk, 0 - 1. Unset when it gave none on this chunk:
+    /// a chat LLM answers only yes or no, and &lt;code>OUTCOME_NO_VERDICT&lt;/code>, &lt;code>OUTCOME_DICTATION_GUARD&lt;/code> and
+    /// a final the detector was not asked for carry none.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float EndOfTurnProbability {
+      get { if ((_hasBits0 & 1) != 0) { return endOfTurnProbability_; } else { return EndOfTurnProbabilityDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        endOfTurnProbability_ = value;
+      }
+    }
+    /// <summary>Gets whether the "end_of_turn_probability" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasEndOfTurnProbability {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "end_of_turn_probability" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearEndOfTurnProbability() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "end_of_turn_probability_threshold" field.</summary>
+    public const int EndOfTurnProbabilityThresholdFieldNumber = 4;
+    private readonly static float EndOfTurnProbabilityThresholdDefaultValue = 0F;
+
+    private float endOfTurnProbabilityThreshold_;
+    /// <summary>
+    /// The threshold &lt;code>end_of_turn_probability&lt;/code> was compared with. Set exactly when the probability is.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float EndOfTurnProbabilityThreshold {
+      get { if ((_hasBits0 & 2) != 0) { return endOfTurnProbabilityThreshold_; } else { return EndOfTurnProbabilityThresholdDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        endOfTurnProbabilityThreshold_ = value;
+      }
+    }
+    /// <summary>Gets whether the "end_of_turn_probability_threshold" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasEndOfTurnProbabilityThreshold {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "end_of_turn_probability_threshold" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearEndOfTurnProbabilityThreshold() {
+      _hasBits0 &= ~2;
+    }
+
+    /// <summary>Field number for the "silence_seconds" field.</summary>
+    public const int SilenceSecondsFieldNumber = 5;
+    private float silenceSeconds_;
+    /// <summary>
+    /// Seconds from the end of the caller's speech, as the voice activity detection placed it, to the end of this
+    /// chunk. 0 while the caller is still speaking (e.g. &lt;code>OUTCOME_MAX_UTTERANCE_DURATION&lt;/code>).
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float SilenceSeconds {
+      get { return silenceSeconds_; }
+      set {
+        silenceSeconds_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as TurnDecision);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(TurnDecision other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Outcome != other.Outcome) return false;
+      if (TurnDetector != other.TurnDetector) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(EndOfTurnProbability, other.EndOfTurnProbability)) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(EndOfTurnProbabilityThreshold, other.EndOfTurnProbabilityThreshold)) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(SilenceSeconds, other.SilenceSeconds)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Outcome != global::Ondewo.S2T.TurnDecision.Types.Outcome.Unspecified) hash ^= Outcome.GetHashCode();
+      if (TurnDetector != global::Ondewo.S2T.TurnDecision.Types.TurnDetector.Unspecified) hash ^= TurnDetector.GetHashCode();
+      if (HasEndOfTurnProbability) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(EndOfTurnProbability);
+      if (HasEndOfTurnProbabilityThreshold) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(EndOfTurnProbabilityThreshold);
+      if (SilenceSeconds != 0F) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(SilenceSeconds);
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Outcome != global::Ondewo.S2T.TurnDecision.Types.Outcome.Unspecified) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) Outcome);
+      }
+      if (TurnDetector != global::Ondewo.S2T.TurnDecision.Types.TurnDetector.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) TurnDetector);
+      }
+      if (HasEndOfTurnProbability) {
+        output.WriteRawTag(29);
+        output.WriteFloat(EndOfTurnProbability);
+      }
+      if (HasEndOfTurnProbabilityThreshold) {
+        output.WriteRawTag(37);
+        output.WriteFloat(EndOfTurnProbabilityThreshold);
+      }
+      if (SilenceSeconds != 0F) {
+        output.WriteRawTag(45);
+        output.WriteFloat(SilenceSeconds);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Outcome != global::Ondewo.S2T.TurnDecision.Types.Outcome.Unspecified) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) Outcome);
+      }
+      if (TurnDetector != global::Ondewo.S2T.TurnDecision.Types.TurnDetector.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) TurnDetector);
+      }
+      if (HasEndOfTurnProbability) {
+        output.WriteRawTag(29);
+        output.WriteFloat(EndOfTurnProbability);
+      }
+      if (HasEndOfTurnProbabilityThreshold) {
+        output.WriteRawTag(37);
+        output.WriteFloat(EndOfTurnProbabilityThreshold);
+      }
+      if (SilenceSeconds != 0F) {
+        output.WriteRawTag(45);
+        output.WriteFloat(SilenceSeconds);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Outcome != global::Ondewo.S2T.TurnDecision.Types.Outcome.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Outcome);
+      }
+      if (TurnDetector != global::Ondewo.S2T.TurnDecision.Types.TurnDetector.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) TurnDetector);
+      }
+      if (HasEndOfTurnProbability) {
+        size += 1 + 4;
+      }
+      if (HasEndOfTurnProbabilityThreshold) {
+        size += 1 + 4;
+      }
+      if (SilenceSeconds != 0F) {
+        size += 1 + 4;
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(TurnDecision other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Outcome != global::Ondewo.S2T.TurnDecision.Types.Outcome.Unspecified) {
+        Outcome = other.Outcome;
+      }
+      if (other.TurnDetector != global::Ondewo.S2T.TurnDecision.Types.TurnDetector.Unspecified) {
+        TurnDetector = other.TurnDetector;
+      }
+      if (other.HasEndOfTurnProbability) {
+        EndOfTurnProbability = other.EndOfTurnProbability;
+      }
+      if (other.HasEndOfTurnProbabilityThreshold) {
+        EndOfTurnProbabilityThreshold = other.EndOfTurnProbabilityThreshold;
+      }
+      if (other.SilenceSeconds != 0F) {
+        SilenceSeconds = other.SilenceSeconds;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            Outcome = (global::Ondewo.S2T.TurnDecision.Types.Outcome) input.ReadEnum();
+            break;
+          }
+          case 16: {
+            TurnDetector = (global::Ondewo.S2T.TurnDecision.Types.TurnDetector) input.ReadEnum();
+            break;
+          }
+          case 29: {
+            EndOfTurnProbability = input.ReadFloat();
+            break;
+          }
+          case 37: {
+            EndOfTurnProbabilityThreshold = input.ReadFloat();
+            break;
+          }
+          case 45: {
+            SilenceSeconds = input.ReadFloat();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            Outcome = (global::Ondewo.S2T.TurnDecision.Types.Outcome) input.ReadEnum();
+            break;
+          }
+          case 16: {
+            TurnDetector = (global::Ondewo.S2T.TurnDecision.Types.TurnDetector) input.ReadEnum();
+            break;
+          }
+          case 29: {
+            EndOfTurnProbability = input.ReadFloat();
+            break;
+          }
+          case 37: {
+            EndOfTurnProbabilityThreshold = input.ReadFloat();
+            break;
+          }
+          case 45: {
+            SilenceSeconds = input.ReadFloat();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the TurnDecision message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// What the server decided.
+      /// </summary>
+      public enum Outcome {
+        /// <summary>
+        /// Unspecified. Never sent.
+        /// </summary>
+        [pbr::OriginalName("OUTCOME_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// Not final: the turn detector judged the turn not finished. The utterance stays open until the caller speaks
+        /// again or the silence reaches &lt;code>TurnDetectionOptions.incomplete_max_silence_seconds&lt;/code>.
+        /// </summary>
+        [pbr::OriginalName("OUTCOME_NOT_FINISHED")] NotFinished = 1,
+        /// <summary>
+        /// Not final: the turn detector gave no usable verdict (unreachable, too late or an unusable answer), which
+        /// counts as not finished.
+        /// </summary>
+        [pbr::OriginalName("OUTCOME_NO_VERDICT")] NoVerdict = 2,
+        /// <summary>
+        /// Not final: the text stops in the middle of a dictated value (a number, an IBAN, ...), so the turn counts as
+        /// not finished without asking the turn detector.
+        /// </summary>
+        [pbr::OriginalName("OUTCOME_DICTATION_GUARD")] DictationGuard = 3,
+        /// <summary>
+        /// Not final: the turn detector judged the turn finished, but with a probability inside a hold band, so the
+        /// utterance is held for the band's silence before it is committed.
+        /// </summary>
+        [pbr::OriginalName("OUTCOME_HOLD_UNCERTAIN")] HoldUncertain = 4,
+        /// <summary>
+        /// Not final: the turn detector judged the turn finished, committed only after the minimum endpointing delay of
+        /// silence.
+        /// </summary>
+        [pbr::OriginalName("OUTCOME_HOLD_MIN_DELAY")] HoldMinDelay = 5,
+        /// <summary>
+        /// Final: the turn detector judged the turn finished.
+        /// </summary>
+        [pbr::OriginalName("OUTCOME_FINISHED")] Finished = 6,
+        /// <summary>
+        /// Final: a hold (&lt;code>OUTCOME_HOLD_UNCERTAIN&lt;/code>, &lt;code>OUTCOME_HOLD_MIN_DELAY&lt;/code>) ran out in silence.
+        /// </summary>
+        [pbr::OriginalName("OUTCOME_HOLD_ELAPSED")] HoldElapsed = 7,
+        /// <summary>
+        /// Final: after a turn kept open as not finished, the silence reached
+        /// &lt;code>TurnDetectionOptions.incomplete_max_silence_seconds&lt;/code>.
+        /// </summary>
+        [pbr::OriginalName("OUTCOME_SILENCE_LIMIT")] SilenceLimit = 8,
+        /// <summary>
+        /// Final: the voice activity detection found the end of speech (&lt;code>min_duration_off&lt;/code> of silence) and no
+        /// turn detector was asked: there is no turn detection on the stream (&lt;code>turn_detector&lt;/code> is
+        /// &lt;code>TURN_DETECTOR_UNSPECIFIED&lt;/code>), or the audio after the last partial window was too short or too
+        /// quiet to judge.
+        /// </summary>
+        [pbr::OriginalName("OUTCOME_END_OF_SPEECH")] EndOfSpeech = 9,
+        /// <summary>
+        /// Final: the utterance reached the server's maximum utterance duration.
+        /// </summary>
+        [pbr::OriginalName("OUTCOME_MAX_UTTERANCE_DURATION")] MaxUtteranceDuration = 10,
+        /// <summary>
+        /// Final: the stream ended during the utterance.
+        /// </summary>
+        [pbr::OriginalName("OUTCOME_END_OF_STREAM")] EndOfStream = 11,
+      }
+
+      /// <summary>
+      /// The turn detector of the stream (the variant of &lt;code>TurnDetectionOptions.oneof_turn_detector&lt;/code> in use).
+      /// </summary>
+      public enum TurnDetector {
+        /// <summary>
+        /// No turn detection on this stream.
+        /// </summary>
+        [pbr::OriginalName("TURN_DETECTOR_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// &lt;code>TurnDetectionOptions.turn_detection_chat_llm_options&lt;/code>
+        /// </summary>
+        [pbr::OriginalName("TURN_DETECTOR_CHAT_LLM")] ChatLlm = 1,
+        /// <summary>
+        /// &lt;code>TurnDetectionOptions.turn_detection_end_of_utterance_llm_options&lt;/code>
+        /// </summary>
+        [pbr::OriginalName("TURN_DETECTOR_END_OF_UTTERANCE_LLM")] EndOfUtteranceLlm = 2,
+        /// <summary>
+        /// &lt;code>TurnDetectionOptions.turn_detection_ondewo_de_options&lt;/code>
+        /// </summary>
+        [pbr::OriginalName("TURN_DETECTOR_ONDEWO_DE")] OndewoDe = 3,
+        /// <summary>
+        /// &lt;code>TurnDetectionOptions.turn_detection_ondewo_de_fusion_options&lt;/code>
+        /// </summary>
+        [pbr::OriginalName("TURN_DETECTOR_ONDEWO_DE_FUSION")] OndewoDeFusion = 4,
+        /// <summary>
+        /// &lt;code>TurnDetectionOptions.turn_detection_pipecat_smart_turn_options&lt;/code>
+        /// </summary>
+        [pbr::OriginalName("TURN_DETECTOR_PIPECAT_SMART_TURN")] PipecatSmartTurn = 5,
+      }
+
+    }
+    #endregion
+
+  }
+
+  /// <summary>
+  /// A request to transcribe an audio file
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TranscribeFileRequest : pb::IMessage<TranscribeFileRequest>
@@ -7046,7 +7666,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[15]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[16]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7282,7 +7902,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>The response message for a transcribe file request&lt;/p>
+  /// The response message for a transcribe file request
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TranscribeFileResponse : pb::IMessage<TranscribeFileResponse>
@@ -7299,7 +7919,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[16]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[17]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7555,7 +8175,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>The pipeline id for a specific pipeline configuration&lt;/p>
+  /// The pipeline id for a specific pipeline configuration
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tPipelineId : pb::IMessage<S2tPipelineId>
@@ -7572,7 +8192,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[17]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[18]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7759,7 +8379,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Request to list all speech-to-text pipelines. Optionally also filter criteria can be set&lt;/p>
+  /// Request to list all speech-to-text pipelines. Optionally also filter criteria can be set
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListS2tPipelinesRequest : pb::IMessage<ListS2tPipelinesRequest>
@@ -7776,7 +8396,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[18]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8051,7 +8671,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>ListS2tPipelinesResponse is used to return a list of all speech-to-text pipelines.&lt;/p>
+  /// ListS2tPipelinesResponse is used to return a list of all speech-to-text pipelines.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListS2tPipelinesResponse : pb::IMessage<ListS2tPipelinesResponse>
@@ -8068,7 +8688,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[19]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[20]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8246,7 +8866,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>ListS2tLanguagesRequest is used to request a list of available languages. Optionally, filters can be set.&lt;/p>
+  /// ListS2tLanguagesRequest is used to request a list of available languages. Optionally, filters can be set.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListS2tLanguagesRequest : pb::IMessage<ListS2tLanguagesRequest>
@@ -8263,7 +8883,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[20]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[21]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8469,7 +9089,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Response message to list available languages&lt;/p>
+  /// Response message to list available languages
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListS2tLanguagesResponse : pb::IMessage<ListS2tLanguagesResponse>
@@ -8486,7 +9106,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[21]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[22]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8662,7 +9282,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Request message to list available domains. Optionally also filters can be set.&lt;/p>
+  /// Request message to list available domains. Optionally also filters can be set.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListS2tDomainsRequest : pb::IMessage<ListS2tDomainsRequest>
@@ -8679,7 +9299,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[22]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[23]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8884,7 +9504,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Response message to list available domains&lt;/p>
+  /// Response message to list available domains
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListS2tDomainsResponse : pb::IMessage<ListS2tDomainsResponse>
@@ -8901,7 +9521,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[23]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[24]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9077,7 +9697,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>S2tGetServiceInfoResponse is used to return version information about the speech-to-text service.&lt;/p>
+  /// S2tGetServiceInfoResponse is used to return version information about the speech-to-text service.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tGetServiceInfoResponse : pb::IMessage<S2tGetServiceInfoResponse>
@@ -9094,7 +9714,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[24]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[25]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9281,7 +9901,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Speech2TextConfig is a configuration message for the speech-to-text pipeline&lt;/p>
+  /// Speech2TextConfig is a configuration message for the speech-to-text pipeline
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Speech2TextConfig : pb::IMessage<Speech2TextConfig>
@@ -9298,7 +9918,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[25]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[26]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9819,7 +10439,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>S2tDescription contains descriptive information about the speech-to-text pipeline.&lt;/p>
+  /// S2tDescription contains descriptive information about the speech-to-text pipeline.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tDescription : pb::IMessage<S2tDescription>
@@ -9836,7 +10456,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[26]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[27]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10143,7 +10763,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>S2tInference contains information about inference models used in the speech-to-text pipeline.&lt;/p>
+  /// S2tInference contains information about inference models used in the speech-to-text pipeline.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tInference : pb::IMessage<S2tInference>
@@ -10160,7 +10780,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[27]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[28]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10445,7 +11065,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>AcousticModels contains information about different types of acoustic models.&lt;/p>
+  /// AcousticModels contains information about different types of acoustic models.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AcousticModels : pb::IMessage<AcousticModels>
@@ -10462,7 +11082,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[28]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[29]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11090,7 +11710,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>S2tCloudServiceAmazon message contains settings for the Amazon web service Cloud service inference.&lt;/p>
+  /// S2tCloudServiceAmazon message contains settings for the Amazon web service Cloud service inference.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tCloudServiceAmazon : pb::IMessage<S2tCloudServiceAmazon>
@@ -11107,7 +11727,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[29]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[30]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11503,7 +12123,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>S2tCloudServiceDeepgram message contains settings for the Deepgram Cloud service inference.&lt;/p>
+  /// S2tCloudServiceDeepgram message contains settings for the Deepgram Cloud service inference.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tCloudServiceDeepgram : pb::IMessage<S2tCloudServiceDeepgram>
@@ -11520,7 +12140,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[30]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[31]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11955,7 +12575,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>S2tCloudServiceGoogle message contains settings for the Google Cloud service inference.&lt;/p>
+  /// S2tCloudServiceGoogle message contains settings for the Google Cloud service inference.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tCloudServiceGoogle : pb::IMessage<S2tCloudServiceGoogle>
@@ -11972,7 +12592,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[31]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[32]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12407,7 +13027,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>S2tCloudServiceMicrosoft message contains settings for the Microsoft Azure Cloud service inference.&lt;/p>
+  /// S2tCloudServiceMicrosoft message contains settings for the Microsoft Azure Cloud service inference.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tCloudServiceMicrosoft : pb::IMessage<S2tCloudServiceMicrosoft>
@@ -12424,7 +13044,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[32]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[33]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12694,7 +13314,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Whisper contains information about the Whisper model.&lt;/p>
+  /// Whisper contains information about the Whisper model.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Whisper : pb::IMessage<Whisper>
@@ -12711,7 +13331,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[33]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[34]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13018,7 +13638,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>WhisperTriton contains information about the Whisper model using Triton.&lt;/p>
+  /// WhisperTriton contains information about the Whisper model using Triton.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class WhisperTriton : pb::IMessage<WhisperTriton>
@@ -13035,7 +13655,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[34]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[35]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13502,7 +14122,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Wav2Vec contains information about the Wav2Vec model.&lt;/p>
+  /// Wav2Vec contains information about the Wav2Vec model.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Wav2Vec : pb::IMessage<Wav2Vec>
@@ -13519,7 +14139,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[35]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[36]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13746,7 +14366,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Wav2VecTriton contains information about the Wav2Vec model using Triton.&lt;/p>
+  /// Wav2VecTriton contains information about the Wav2Vec model using Triton.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Wav2VecTriton : pb::IMessage<Wav2VecTriton>
@@ -13763,7 +14383,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[36]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[37]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14150,7 +14770,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Parakeet contains information about the Parakeet model.&lt;/p>
+  /// Parakeet contains information about the Parakeet model.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Parakeet : pb::IMessage<Parakeet>
@@ -14167,7 +14787,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[37]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[38]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14514,7 +15134,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>PtFiles contains information about PT files.&lt;/p>
+  /// PtFiles contains information about PT files.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class PtFiles : pb::IMessage<PtFiles>
@@ -14531,7 +15151,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[38]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[39]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14758,7 +15378,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>CkptFile contains information about checkpoint files.&lt;/p>
+  /// CkptFile contains information about checkpoint files.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CkptFile : pb::IMessage<CkptFile>
@@ -14775,7 +15395,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[39]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[40]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14962,7 +15582,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>LanguageModels contains information about language models.&lt;/p>
+  /// LanguageModels contains information about language models.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LanguageModels : pb::IMessage<LanguageModels>
@@ -14979,7 +15599,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[40]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[41]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15326,7 +15946,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>StreamingServer contains information about the streaming server.&lt;/p>
+  /// StreamingServer contains information about the streaming server.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class StreamingServer : pb::IMessage<StreamingServer>
@@ -15343,7 +15963,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[41]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[42]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15659,7 +16279,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>StreamingSpeechRecognition contains information about streaming speech recognition settings.&lt;/p>
+  /// StreamingSpeechRecognition contains information about streaming speech recognition settings.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class StreamingSpeechRecognition : pb::IMessage<StreamingSpeechRecognition>
@@ -15677,7 +16297,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[42]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[43]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16152,14 +16772,9 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>TurnDetectionOptions configures turn detection: deciding, at a pause of the caller, whether the caller has
-  /// finished the turn. Exactly one turn detector is chosen by &lt;code>oneof_turn_detector&lt;/code>; the fields outside it
-  /// apply to every detector.&lt;/p>
-  /// &lt;p>Precedence for every field: the request config's value
-  /// (&lt;code>TranscribeRequestConfig.utterance_detection.turn_detection&lt;/code>), then the pipeline config's value
-  /// (&lt;code>StreamingSpeechRecognition.turn_detection&lt;/code>), then the server's configured value. When the request
-  /// config chooses a different detector than the pipeline config, the request config's detector is used with only
-  /// its own fields: none of the pipeline config's detector fields carry over.&lt;/p>
+  /// TurnDetectionOptions configures turn detection: deciding, at a pause of the caller, whether the caller has finished the turn. Exactly one turn detector is chosen by &lt;code>oneof_turn_detector&lt;/code>; the fields outside it apply to every detector.
+  ///
+  /// Precedence for every field: the request config's value (&lt;code>TranscribeRequestConfig.utterance_detection.turn_detection&lt;/code>), then the pipeline config's value (&lt;code>StreamingSpeechRecognition.turn_detection&lt;/code>), then the server's configured value. When the request config chooses a different detector than the pipeline config, the request config's detector is used with only its own fields: none of the pipeline config's detector fields carry over.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TurnDetectionOptions : pb::IMessage<TurnDetectionOptions>
@@ -16177,7 +16792,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[43]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[44]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17036,8 +17651,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>TurnDetectionChatLlmOptions configures a chat LLM as the turn detector: the LLM is asked, with the prompts
-  /// below and the transcription of the turn, whether the caller has finished.&lt;/p>
+  /// TurnDetectionChatLlmOptions configures a chat LLM as the turn detector: the LLM is asked, with the prompts below and the transcription of the turn, whether the caller has finished.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TurnDetectionChatLlmOptions : pb::IMessage<TurnDetectionChatLlmOptions>
@@ -17054,7 +17668,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[44]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[45]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17360,10 +17974,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>TurnDetectionEndOfUtteranceLlmOptions configures an end-of-utterance LLM (LiveKit-shaped, e.g.
-  /// &lt;code>livekit/turn-detector&lt;/code>) as the turn detector: the model scores the probability of the
-  /// end-of-utterance token after the turn's transcription and, when
-  /// &lt;code>TurnDetectionOptions.turn_detection_conversation_context&lt;/code> is set, the turns before it.&lt;/p>
+  /// TurnDetectionEndOfUtteranceLlmOptions configures an end-of-utterance LLM (LiveKit-shaped, e.g. &lt;code>livekit/turn-detector&lt;/code>) as the turn detector: the model scores the probability of the end-of-utterance token after the turn's transcription and, when &lt;code>TurnDetectionOptions.turn_detection_conversation_context&lt;/code> is set, the turns before it.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TurnDetectionEndOfUtteranceLlmOptions : pb::IMessage<TurnDetectionEndOfUtteranceLlmOptions>
@@ -17381,7 +17992,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[45]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[46]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17803,8 +18414,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>TurnDetectionOndewoDeOptions configures the ONDEWO German turn-detection model as the turn detector. It judges
-  /// the turn from its text and word timing and is served by vLLM.&lt;/p>
+  /// TurnDetectionOndewoDeOptions configures the ONDEWO German turn-detection model as the turn detector. It judges the turn from its text and word timing and is served by vLLM.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TurnDetectionOndewoDeOptions : pb::IMessage<TurnDetectionOndewoDeOptions>
@@ -17822,7 +18432,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[46]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[47]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18080,9 +18690,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>TurnDetectionOndewoDeFusionOptions configures the ONDEWO German fusion turn detector. It combines the ONDEWO
-  /// German text model on vLLM, acoustic heads on Triton and signals computed from the stream into one end-of-turn
-  /// probability. The Triton heads, the text model's served name and the weights file are server settings.&lt;/p>
+  /// TurnDetectionOndewoDeFusionOptions configures the ONDEWO German fusion turn detector. It combines the ONDEWO German text model on vLLM, acoustic heads on Triton and signals computed from the stream into one end-of-turn probability. The Triton heads, the text model's served name and the weights file are server settings.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TurnDetectionOndewoDeFusionOptions : pb::IMessage<TurnDetectionOndewoDeFusionOptions>
@@ -18100,7 +18708,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[47]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[48]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18355,9 +18963,9 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>TurnDetectionPipecatSmartTurnOptions configures pipecat Smart Turn v3.2 as the turn detector. It judges the
-  /// turn from the caller's audio alone and is served by Triton.&lt;/p>
-  /// &lt;p>Model: &lt;a href="https://github.com/pipecat-ai/smart-turn">pipecat Smart Turn&lt;/a>&lt;/p>
+  /// TurnDetectionPipecatSmartTurnOptions configures pipecat Smart Turn v3.2 as the turn detector. It judges the turn from the caller's audio alone and is served by Triton.
+  ///
+  /// Model: &lt;a href="https://github.com/pipecat-ai/smart-turn">pipecat Smart Turn&lt;/a>
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TurnDetectionPipecatSmartTurnOptions : pb::IMessage<TurnDetectionPipecatSmartTurnOptions>
@@ -18375,7 +18983,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[48]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[49]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18864,9 +19472,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>TurnDetectionConversationContext carries the latest turns of the conversation for
-  /// &lt;code>TurnDetectionEndOfUtteranceLlmOptions&lt;/code> (see
-  /// &lt;code>TurnDetectionOptions.turn_detection_conversation_context&lt;/code>). No other detector reads it.&lt;/p>
+  /// TurnDetectionConversationContext carries the latest turns of the conversation for &lt;code>TurnDetectionEndOfUtteranceLlmOptions&lt;/code> (see &lt;code>TurnDetectionOptions.turn_detection_conversation_context&lt;/code>). No other detector reads it.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TurnDetectionConversationContext : pb::IMessage<TurnDetectionConversationContext>
@@ -18883,7 +19489,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[49]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[50]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19060,8 +19666,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>One turn of the conversation context of the turn detection, read only by
-  /// &lt;code>TurnDetectionEndOfUtteranceLlmOptions&lt;/code>.&lt;/p>
+  /// One turn of the conversation context of the turn detection, read only by &lt;code>TurnDetectionEndOfUtteranceLlmOptions&lt;/code>.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TurnDetectionContextTurn : pb::IMessage<TurnDetectionContextTurn>
@@ -19078,7 +19683,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[50]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[51]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19308,7 +19913,7 @@ namespace Ondewo.S2T {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static partial class Types {
       /// <summary>
-      /// &lt;p>Who spoke the turn.&lt;/p>
+      /// Who spoke the turn.
       /// </summary>
       public enum Role {
         /// <summary>
@@ -19332,8 +19937,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>TurnDetectionHoldBands carries the hold bands of &lt;code>TurnDetectionEndOfUtteranceLlmOptions&lt;/code>. No other
-  /// detector reads them.&lt;/p>
+  /// TurnDetectionHoldBands carries the hold bands of &lt;code>TurnDetectionEndOfUtteranceLlmOptions&lt;/code>. No other detector reads them.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TurnDetectionHoldBands : pb::IMessage<TurnDetectionHoldBands>
@@ -19350,7 +19954,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[51]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[52]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19528,7 +20132,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>One hold band of &lt;code>TurnDetectionEndOfUtteranceLlmOptions&lt;/code>.&lt;/p>
+  /// One hold band of &lt;code>TurnDetectionEndOfUtteranceLlmOptions&lt;/code>.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TurnDetectionHoldBand : pb::IMessage<TurnDetectionHoldBand>
@@ -19545,7 +20149,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[52]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[53]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19773,7 +20377,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration options for OpenAI client chat completion requests used in turn detection and LLM post-processing.&lt;/p>
+  /// Configuration options for OpenAI client chat completion requests used in turn detection and LLM post-processing.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class OpenaiLlmOptions : pb::IMessage<OpenaiLlmOptions>
@@ -19791,7 +20395,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[53]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[54]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -21721,7 +22325,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>VoiceActivityDetection contains information about voice activity detection settings.&lt;/p>
+  /// VoiceActivityDetection contains information about voice activity detection settings.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class VoiceActivityDetection : pb::IMessage<VoiceActivityDetection>
@@ -21738,7 +22342,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[54]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[55]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -22199,8 +22803,9 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Pyannote contains configuration for the Pyannote voice activity detection model.&lt;/p>
-  /// &lt;p>Library: &lt;a href="https://github.com/pyannote/pyannote-audio/blob/develop/tutorials/voice_activity_detection.ipynb">pyannote-audio&lt;/a>&lt;/p>
+  /// Pyannote contains configuration for the Pyannote voice activity detection model.
+  ///
+  /// Library: &lt;a href="https://github.com/pyannote/pyannote-audio/blob/develop/tutorials/voice_activity_detection.ipynb">pyannote-audio&lt;/a>
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Pyannote : pb::IMessage<Pyannote>
@@ -22217,7 +22822,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[55]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[56]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -22606,11 +23211,11 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Silero contains configuration for the Silero voice activity detection model.&lt;/p>
-  /// &lt;p>Unlike &lt;code>Pyannote&lt;/code>, Silero is configured with its own parameters rather than
-  /// &lt;code>(min_duration_on, min_duration_off)&lt;/code>. They carry exactly the meaning they have
-  /// upstream in &lt;code>get_speech_timestamps&lt;/code> / &lt;code>VADIterator&lt;/code>.&lt;/p>
-  /// &lt;p>Library: &lt;a href="https://github.com/snakers4/silero-vad">silero-vad&lt;/a>&lt;/p>
+  /// Silero contains configuration for the Silero voice activity detection model.
+  ///
+  /// Unlike &lt;code>Pyannote&lt;/code>, Silero is configured with its own parameters rather than &lt;code>(min_duration_on, min_duration_off)&lt;/code>. They carry exactly the meaning they have upstream in &lt;code>get_speech_timestamps&lt;/code> / &lt;code>VADIterator&lt;/code>.
+  ///
+  /// Library: &lt;a href="https://github.com/snakers4/silero-vad">silero-vad&lt;/a>
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Silero : pb::IMessage<Silero>
@@ -22628,7 +23233,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[56]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[57]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -23166,11 +23771,9 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>WespeakerTsd contains configuration for the WeSpeaker target-speaker detection (TSD)
-  /// model. Given a reference speaker embedding, it decides whether a newly detected utterance
-  /// was spoken by the same person, so that speech from a different speaker (e.g. background
-  /// noise, crosstalk, or a barge-in) can be rejected.&lt;/p>
-  /// &lt;p>Library: &lt;a href="https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM">wespeaker-voxceleb-resnet34-LM&lt;/a>&lt;/p>
+  /// WespeakerTsd contains configuration for the WeSpeaker target-speaker detection (TSD) model. Given a reference speaker embedding, it decides whether a newly detected utterance was spoken by the same person, so that speech from a different speaker (e.g. background noise, crosstalk, or a barge-in) can be rejected.
+  ///
+  /// Library: &lt;a href="https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM">wespeaker-voxceleb-resnet34-LM&lt;/a>
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class WespeakerTsd : pb::IMessage<WespeakerTsd>
@@ -23188,7 +23791,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[57]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[58]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -23653,7 +24256,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>PostProcessing contains the configuration for post-processing.&lt;/p>
+  /// PostProcessing contains the configuration for post-processing.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class PostProcessing : pb::IMessage<PostProcessing>
@@ -23670,7 +24273,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[58]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[59]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -23895,7 +24498,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>PostProcessors contains configurations for post-processors.&lt;/p>
+  /// PostProcessors contains configurations for post-processors.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class PostProcessors : pb::IMessage<PostProcessors>
@@ -23912,7 +24515,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[59]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[60]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -24206,7 +24809,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>SymSpell contains configuration for the SymSpell spelling correction.&lt;/p>
+  /// SymSpell contains configuration for the SymSpell spelling correction.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SymSpell : pb::IMessage<SymSpell>
@@ -24223,7 +24826,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[60]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[61]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -24491,7 +25094,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>S2tNormalization contains configuration for the speech-to-text normalization.&lt;/p>
+  /// S2tNormalization contains configuration for the speech-to-text normalization.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tNormalization : pb::IMessage<S2tNormalization>
@@ -24508,7 +25111,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[61]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[62]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -24724,7 +25327,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>S2tLlmPostProcessing contains configuration for the speech-to-text postprocessing with LLM.&lt;/p>
+  /// S2tLlmPostProcessing contains configuration for the speech-to-text postprocessing with LLM.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tLlmPostProcessing : pb::IMessage<S2tLlmPostProcessing>
@@ -24741,7 +25344,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[62]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[63]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -25486,7 +26089,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration of the options to translation task in LLM post-processing.&lt;/p>
+  /// Configuration of the options to translation task in LLM post-processing.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tLlmPostProcessingTranslationOptions : pb::IMessage<S2tLlmPostProcessingTranslationOptions>
@@ -25504,7 +26107,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[63]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[64]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -25815,7 +26418,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration of the options to inverse-normalization task in LLM post-processing.&lt;/p>
+  /// Configuration of the options to inverse-normalization task in LLM post-processing.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tLlmPostProcessingInverseNormalizationOptions : pb::IMessage<S2tLlmPostProcessingInverseNormalizationOptions>
@@ -25833,7 +26436,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[64]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[65]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -26330,7 +26933,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration of the options to normalization task in LLM post-processing.&lt;/p>
+  /// Configuration of the options to normalization task in LLM post-processing.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tLlmPostProcessingNormalizationOptions : pb::IMessage<S2tLlmPostProcessingNormalizationOptions>
@@ -26348,7 +26951,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[65]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[66]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -26845,7 +27448,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Configuration of the options to summarization task in LLM post-processing.&lt;/p>
+  /// Configuration of the options to summarization task in LLM post-processing.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tLlmPostProcessingSummarizationOptions : pb::IMessage<S2tLlmPostProcessingSummarizationOptions>
@@ -26863,7 +27466,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[66]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[67]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -27230,9 +27833,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Common configuration for an individual LLM post-processing sub-task (e.g. email, phone number,
-  /// date and time, credit card number, social security number, time zone).
-  /// Used by both normalization and inverse-normalization tasks.&lt;/p>
+  /// Common configuration for an individual LLM post-processing sub-task (e.g. email, phone number, date and time, credit card number, social security number, time zone). Used by both normalization and inverse-normalization tasks.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class S2tLlmPostProcessingSubTaskOptions : pb::IMessage<S2tLlmPostProcessingSubTaskOptions>
@@ -27250,7 +27851,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[67]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[68]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -27508,7 +28109,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>Logging contains configuration for logging.&lt;/p>
+  /// Logging contains configuration for logging.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Logging : pb::IMessage<Logging>
@@ -27525,7 +28126,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[68]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[69]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -27752,7 +28353,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>ListS2tLanguageModelsRequest is used to request a list of available language models for specified pipelines.&lt;/p>
+  /// ListS2tLanguageModelsRequest is used to request a list of available language models for specified pipelines.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListS2tLanguageModelsRequest : pb::IMessage<ListS2tLanguageModelsRequest>
@@ -27769,7 +28370,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[69]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[70]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -27946,7 +28547,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>LanguageModelPipelineId contains information about a pipeline and its available language models.&lt;/p>
+  /// LanguageModelPipelineId contains information about a pipeline and its available language models.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LanguageModelPipelineId : pb::IMessage<LanguageModelPipelineId>
@@ -27963,7 +28564,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[70]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[71]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -28179,7 +28780,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>ListS2tLanguageModelsResponse is used to return the available language models for specified pipelines.&lt;/p>
+  /// ListS2tLanguageModelsResponse is used to return the available language models for specified pipelines.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListS2tLanguageModelsResponse : pb::IMessage<ListS2tLanguageModelsResponse>
@@ -28196,7 +28797,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[71]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[72]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -28375,7 +28976,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>CreateUserLanguageModelRequest is used to request the creation of a new user-specific language model.&lt;/p>
+  /// CreateUserLanguageModelRequest is used to request the creation of a new user-specific language model.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CreateUserLanguageModelRequest : pb::IMessage<CreateUserLanguageModelRequest>
@@ -28392,7 +28993,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[72]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[73]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -28579,7 +29180,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>DeleteUserLanguageModelRequest is used to request the deletion of a user-specific language model.&lt;/p>
+  /// DeleteUserLanguageModelRequest is used to request the deletion of a user-specific language model.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class DeleteUserLanguageModelRequest : pb::IMessage<DeleteUserLanguageModelRequest>
@@ -28596,7 +29197,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[73]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[74]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -28783,7 +29384,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>AddDataToUserLanguageModelRequest is used to request the addition of data to a user-specific language model.&lt;/p>
+  /// AddDataToUserLanguageModelRequest is used to request the addition of data to a user-specific language model.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AddDataToUserLanguageModelRequest : pb::IMessage<AddDataToUserLanguageModelRequest>
@@ -28800,7 +29401,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[74]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[75]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -29028,7 +29629,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>TrainUserLanguageModelRequest is used to request the training of a user-specific language model.&lt;/p>
+  /// TrainUserLanguageModelRequest is used to request the training of a user-specific language model.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TrainUserLanguageModelRequest : pb::IMessage<TrainUserLanguageModelRequest>
@@ -29045,7 +29646,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[75]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[76]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -29272,8 +29873,9 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>The request message for &lt;code>ListS2tNormalizationPipelines&lt;/code>.&lt;/p>
-  /// &lt;p>Filter pipelines by attributes in request.&lt;/p>
+  /// The request message for &lt;code>ListS2tNormalizationPipelines&lt;/code>.
+  ///
+  /// Filter pipelines by attributes in request.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListS2tNormalizationPipelinesRequest : pb::IMessage<ListS2tNormalizationPipelinesRequest>
@@ -29290,7 +29892,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[76]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[77]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -29477,7 +30079,7 @@ namespace Ondewo.S2T {
   }
 
   /// <summary>
-  /// &lt;p>The response message for &lt;code>ListS2tNormalizationPipelines&lt;/code>.&lt;/p>
+  /// The response message for &lt;code>ListS2tNormalizationPipelines&lt;/code>.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListS2tNormalizationPipelinesResponse : pb::IMessage<ListS2tNormalizationPipelinesResponse>
@@ -29494,7 +30096,7 @@ namespace Ondewo.S2T {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[77]; }
+      get { return global::Ondewo.S2T.SpeechToTextReflection.Descriptor.MessageTypes[78]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
